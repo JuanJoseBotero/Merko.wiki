@@ -39,4 +39,44 @@ Our solution is an application that streamlines market analysis through the use 
     </tbody>
 </table>
 
-##1.3. Target audience and context
+## 1.3. Target audience and context
+
+## 1.4. Glossary
+<table>
+    <tr>
+        <th>TERM</th>
+        <th>DEFINITION</th>
+    </tr>
+    <tr>
+        <td>API</td>
+        <td>Application Programming Interface: Protocol with a set of rules, used to communicate applications among each other.</td>
+    </tr>
+    <tr>
+        <td>Prompt Template</td>
+        <td>Pre-designed prompt structure that guides the user in providing only the key information needed for the AI to perform a specific market analysis</td>
+    </tr>
+    <tr>
+        <td>LLM</td>
+        <td>Large Language Model: Area of the artificial intelligence trained to understand and generate human language.</td>
+    </tr>
+    <tr>
+        <td>Market analysis</td>
+        <td>The process of studying a specific market within an industry to understand its dynamics, including customer needs, market trends, size, growth potential, competition, and other key factors.</td>
+    </tr>
+    <tr>
+        <td>Objective</td>
+        <td>Specific and measurable goal that an user aims to achieve.</td>
+    </tr>
+    <tr>
+        <td>Prompt</td>
+        <td>The request sent to the LLM composed by specific information provided by the user.</td>
+    </tr>
+    <tr>
+        <td>Dashboards</td>
+        <td>Visual interfaces that display key data and metrics in a clear, organized, and interactive format. In the context of market analysis, dashboards present the results of research and AI-driven insights.</td>
+    </tr>
+    <tr>
+        <td>Commercial area</td>
+        <td>Responsible for managing all activities related to the sale of products or services, developing market strategies, and maintaining customer relationships.</td>
+    </tr>
+</table>
