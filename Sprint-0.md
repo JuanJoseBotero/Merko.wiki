@@ -109,6 +109,6 @@ Our solution is an application that streamlines market analysis through the use 
 
 # 5. Interfaces Design
 
-## 5.1 Prototype
+## 5.1. Prototype
 
-## 5.2 Prototype testing
+## 5.2. Prototype testing
