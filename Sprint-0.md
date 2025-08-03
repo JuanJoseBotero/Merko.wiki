@@ -39,7 +39,7 @@ Our solution is an application that streamlines market analysis through the use 
     </tbody>
 </table>
 
-## 1.3. Target audience and context
+## 1.3. Target Audience and Context
 
 ## 1.4. Glossary
 <table>
@@ -80,3 +80,34 @@ Our solution is an application that streamlines market analysis through the use 
         <td>Responsible for managing all activities related to the sale of products or services, developing market strategies, and maintaining customer relationships.</td>
     </tr>
 </table>
+# 2. Needs assessment
+
+## 2.1. Requirements
+
+## 2.2. Background Check
+
+# 3. Product Planning
+
+## 3.1 Story Mapping
+
+## 3.2 Backlog
+
+## 3.3 Sprint 1 Planning
+
+# 4. Architectural Design
+
+## 4.1. Scope
+
+## 4.2. System Dimensions and Non-Functional Requirements
+
+## 4.3. Domain Model
+
+## 4.4. Description of the Components
+
+## 4.5. Components Diagram
+
+# 5. Interfaces Design
+
+## 5.1 Prototype
+
+## 5.2 Prototype testing
