@@ -1,3 +1,3 @@
 # Cristalytics
 ## Sprints
-### - [Sprint 0](https://github.com/JuanJoseBotero/P2/wiki/Sprint-0)
+### [Sprint 0](https://github.com/JuanJoseBotero/P2/wiki/Sprint-0)
