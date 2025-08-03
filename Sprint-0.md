@@ -80,6 +80,7 @@ Our solution is an application that streamlines market analysis through the use 
         <td>Responsible for managing all activities related to the sale of products or services, developing market strategies, and maintaining customer relationships.</td>
     </tr>
 </table>
+
 # 2. Needs assessment
 
 ## 2.1. Requirements
