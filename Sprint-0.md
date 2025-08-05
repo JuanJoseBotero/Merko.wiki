@@ -12,7 +12,7 @@ Table of Contents
 - [2. Needs Assessment](#2-needs-assessment)
    - [2.1 Functional requirements](#21-functional-requirements)
       - [2.1.1 Requirements](#211-requirements)
-      - [2.1.2 Work Evidence](#212-work-evidence)
+      - [2.1.2 Documentation](#212-documentation)
    - [2.2 Background Check](#22-background-check)
 
 - [3. User Story Mapping and Product Backlog](#3-user-story-mapping-and-product-backlog)
@@ -130,24 +130,26 @@ Our solution is an application that streamlines market analysis through the use 
 | FR01 | If the user wants to access the catalog of prompts the system must display at least 5 predefined prompts that are fully customizable and easy to navigate. |
 | FR02 | If the user wants to configure a prompt the system must allow the user to edit parameters such as geography, customer type, sector,  among others, so that the analysis fits the needs of their business. |
 | FR03 | If the user selects and configures a prompt the system must allow the AI agent to generate a structured and precise analysis that is clear and understandable. |
-| FR04 | If the user wants to complement analyses the system could allow the AI to gather external information via web scraping from reliable sources to integrate it in the dashboard. |
+| FR04 | If the user wants to complement analyses the system should allow the AI to gather external information via web scraping from reliable sources to integrate it in the dashboard. |
 | FR05 | If the user wants to see the results, the system must display a visual dashboard that includes graphs, tables, balance sheets, and projections after processing the analysis to facilitate interpretation. |
 | FR06 | If the user wants to preview an instruction before executing it, the system could display a dynamically updated preview with a clear button to confirm and send it to the AI agent. |
-| FR07 | |
-| FR08 | |
-| FR09 | |
-| FR10 | |
-| FR11 | |
-| FR12 | |
-| FR13 | |
-| FR14 | |
-| FR15 | |
+| FR07 | If the user wants an import and supply chain analysis the AI must evaluate imports, distributors, product categories, and volumes to display results on the dashboard. |
+| FR08 | If the user wants a demand analysis the AI must forecast demand dynamics, identify risks and growth levers to show projections on the dashboard. |
+| FR09 | If the user wants a growth opportunity analysis the AI must identify, prioritize, and rank opportunities to display insights visually on the dashboard. |
+| FR10 | If the user wants a customer analysis the AI must perform segmentation, churn modeling, and provide value propositions with results displayed on the dashboard. |
+| FR11 | If the user wants a competitive analysis the AI must gather competitor insights, financial overviews, and market opportunities to show them in the dashboard. |
+| FR12 | If the user wants a financial analysis the AI must process financial data, predict risks and trends, and present the results in the dashboard with comparative visual formats. |
+| FR13 | If the user wants to log in the system could provide account creation and login forms, validate credentials, maintain sessions, and allow logout from the home page. |
+| FR14 | If the user wants to save analyses the system could allow saving them in the dashboard after login, display them in a list, and provide the option to delete them. |
 
-### 2.1.2 Work Evidence
-- Meeting with the stakeholder to define the overall scope and objectives of the project, with the permission of everyone present at the meeting, we shared the video as evidence. [Meeting Here](https://eafit-my.sharepoint.com/:v:/g/personal/svillav4_eafit_edu_co/EYuWEFumlwRClnNdrnIQTNgB--e2s4IF3aZ-gQhZANu1pg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=F5kd7g)
-- The requirements were obtained collectively based on discussions with stakeholders, as evidenced by the several meetings held for this process [here]().
+### 2.1.2 Documentation
+- **Initial Requirements Definition:** One of the main sessions to define the overall scope and functionalities of the project took place during a meeting with the stakeholder on **July 31st**. With the permission of all attendees, the video of this meeting was recorded and shared as evidence. [Meeting Here](https://eafit-my.sharepoint.com/:v:/g/personal/svillav4_eafit_edu_co/EYuWEFumlwRClnNdrnIQTNgB--e2s4IF3aZ-gQhZANu1pg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=F5kd7g)
+- **Prioritization Technique:** The MoSCoW method was used to prioritize requirements (Must have, Should have, Could have, Won’t have). Additionally, complementary techniques such as User Story Mapping and Acceptance Criteria Workshops were applied to ensure clarity and alignment.
+- **Team Involvement:** The requirements gathering process involved the entire project team, ensuring that multiple perspectives and expertise were considered, some screenshots for evidence [here]().
+- **Refinement Process:** After the initial stakeholder meeting, additional sessions were held between the team to refine and detail the requirements further, focusing on feasibility and alignment with business objectives.
 
 ## 2.2 Background Check 
+
 
 # 3. User Story Mapping and Product Backlog
 ## 3.1 Story Mapping
