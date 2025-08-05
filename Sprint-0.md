@@ -223,10 +223,9 @@ The MVP of the project will consist of a web platform that allows users to enter
 - All communications between the frontend, backend, and external APIs must be carried out using the HTTPS protocol, ensuring the encryption of transmitted data.
 - User input must be properly validated and sanitized, avoiding vulnerabilities such as code injection (SQL injection, XSS, etc.).
 
-**Performance and fault tolerance:** The system must offer adequate response times to provide a good user experience and be able to continue functioning stably in the event of external service failures.
+**fault tolerance:** The system must be able to continue functioning stably in the event of external service failures.
 
 **Acceptance criteria:**
-- For simple requests, such as direct analysis prompts, the system must deliver a response in less than 5 seconds under normal load conditions.
 - The system must implement fault tolerance mechanisms so that if an external API fails (e.g., Google Trends or AI), the backend does not stop or generate fatal errors; it must deliver a friendly error message or use a fallback if possible.
 
 ## 4.3. Domain Model:
