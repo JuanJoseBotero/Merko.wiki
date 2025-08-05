@@ -157,6 +157,7 @@ Our solution is an application that streamlines market analysis through the use 
 ## 3.1 Story Mapping
 
 ## 3.2 Backlog
+See backlog [here](https://github.com/users/JuanJoseBotero/projects/2/views/1)
 
 ## 3.3 Sprint 1 planning
 
