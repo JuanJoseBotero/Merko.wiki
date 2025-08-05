@@ -80,6 +80,8 @@ Our solution is an application that streamlines market analysis through the use 
 ## 1.3. Target Audience and Context
 
 ## 1.4. Process of Interaction
+<img width="1121" height="520" alt="DiagramasP2-Diagrama de Flujo drawio" src="https://github.com/user-attachments/assets/40c4033a-2ed1-4f10-8ccf-04d249abdfd5" />
+
 
 ## 1.5. Glossary
 <table>
