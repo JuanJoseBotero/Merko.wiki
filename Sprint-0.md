@@ -26,6 +26,9 @@ Table of Contents
    - [4.3 Domain Model](#43-domain-model)
    - [4.4 Description of the Components](#44-description-of-the-components)
    - [4.5 Components Diagram](#45-components-diagram)
+   - [4.6 Architecture type](#46-architecture-type)
+   - [4.7 Architecture Diagram](#47-architecture-diagram)
+
 
 - [5. Interfaces Design](#5-interfaces-design)
    - [5.1 Prototype](#51-prototype)
@@ -157,13 +160,95 @@ Our solution is an application that streamlines market analysis through the use 
 
 ## 4.1. Scope
 
+The proposed system is based on the creation of a market agent with a certain level of customization, thanks to prompts with variable words. Its main objective is to collect information on specific topics through AI queries, trend applications such as Google Trends, or techniques such as web scraping. The system must deliver this information processed and represented in statistical diagrams to guide experts in their decision-making.
+
+**Features included in this Scope**
+
+- Creation of dashboards: Users will be able to create different types of dashboards based on the classification of the prompts chosen to collect information.
+
+- Custom prompts: Users can edit certain keywords to gather specific information on the required topic, as well as add extra information to get a better response from the agent.
+
+- Processed data: In order to make the data more readable for decision-making based on expert criteria, it will be represented using different diagrams in a clear and concise manner.
+
+- Dashboard history: Users can view and save data from the dashboards to keep track of and gain insight into how the market changes over time.
+
+**System Boundaries:**
+
+- Dependence on access to information: The system will be heavily dependent on public information accessible through the technologies that will be used, so the result may vary from what is expected.
+
+**Minimiun Viable Producto (MVP):**
+The MVP of the project will consist of a web platform that allows users to enter keywords into prompt templates to obtain a basic market analysis. This initial version will include a simple interface that will send the keyword to the backend. The backend will consult Google Trends to obtain trend data and use an artificial intelligence API to generate a summary of the topic. The results will be displayed clearly on the frontend, allowing the user to better interpret the data.
+
 ## 4.2. System Dimensions and Nonfunctional Requirements
 
-## 4.3. Domain Model
+**System Dimension:** The MVP version of the system will be designed to handle up to 5 simultaneous users. It is expected to receive between 1 and 5 requests per second, each generating responses with average response times of 2 to 4 seconds. These requests involve calls to external APIs such as Google Trends or AI, so moderate latency will be accepted.
 
-## 4.4. Description of the Components
+**Nonfunctional Requirements:**
 
-## 4.5. Components Diagram
+**User-Friendly:** The system must have an intuitive and user-friendly interface. Navigation must be simple, clear, and consistent throughout the site, allowing users to access any module in a maximum of four clicks.
+
+**Acceptance criteria:**
+- The interface must have intuitive and accessible buttons.
+- All system navigation must require a maximum of 4 clicks to access any module or section.
+- The visual design must be consistent throughout the application: same color palette, uniform fonts, and consistent button styles.
+- There must be a clear navigation system, with a main menu visible in all views.
+- All messages (error, confirmation, and help) must be written in an understandable way and in the main language of the application.
+
+**System testability:** The system must allow for the implementation of different types of tests (unit, integration, and functional) that guarantee the correct functioning of its components and the overall quality of the software.
+
+**Acceptance criteria:**
+- Unit tests must be implemented for each module of the system, verifying the expected behavior of individual functions.
+- Integration tests must be performed to validate the correct interaction between system modules (e.g., flow prompts → AI → dashboard).
+- Functional tests must be performed to ensure that user flows meet the requirements defined in the user stories.
+
+
+**System maintainability:** The system must be easily maintainable, allowing future developers to understand and modify the code without difficulty.
+
+**Acceptance criteria:**
+- The source code must be clearly documented, using descriptive variable and function names, as well as comments where necessary.
+- The system architecture must be modularized, facilitating its understanding and modification.
+- All dependencies and external libraries must be declared and versioned in a file such as requirements.txt or package.json.
+- The repository must include a README file with clear instructions for installing, using, testing, and deploying the system.
+
+**System extensibility:** The system must be easily extensible, allowing the incorporation of new functionalities, prompts, or modules without compromising stability or requiring significant rewriting of existing code.
+
+**Acceptance criteria:**
+- The system architecture must be modularized, facilitating the addition of new components such as prompts, filters, or dashboards.
+- A decoupled design must be used, allowing for the modification or expansion of functionalities without altering the core of the system.
+- The application must have clear technical documentation so that new developers can understand and incorporate changes without difficulty.
+
+**System security:** The system must guarantee security in communication and data handling, protecting both the user and the integrity of the system against common threats.
+
+**Acceptance criteria:**
+- All communications between the frontend, backend, and external APIs must be carried out using the HTTPS protocol, ensuring the encryption of transmitted data.
+- User input must be properly validated and sanitized, avoiding vulnerabilities such as code injection (SQL injection, XSS, etc.).
+
+**Performance and fault tolerance:** The system must offer adequate response times to provide a good user experience and be able to continue functioning stably in the event of external service failures.
+
+**Acceptance criteria:**
+- For simple requests, such as direct analysis prompts, the system must deliver a response in less than 5 seconds under normal load conditions.
+- The system must implement fault tolerance mechanisms so that if an external API fails (e.g., Google Trends or AI), the backend does not stop or generate fatal errors; it must deliver a friendly error message or use a fallback if possible.
+
+## 4.3. Domain Model:
+
+## 4.4. Description of the Components:
+
+## 4.5. Components Diagram:
+
+## 4.6. Architecture type:
+
+The architecture is based on a layered architecture (4 layers) that are distributed and connected as follows:
+
+- 1. Presentation layer (Frontend) = Technologies such as React, Typescript, and Tailwind would be used, connected to the logic layer
+
+- 2. Logic layer (Backend): where Django REST would be used to connect to information sources and process it, connected to the persistence layer 
+
+- 3. Persistence layer (Database): We would use dbsqlite3 provided by Django, which stores information from the data access layer and the logic layer, as well as providing responses to the logic layer
+
+- 4. Data access layer: Where we would use everything that can provide us with information, such as APIs with AI, web scraping, or the Google Trends API, connected to the persistence layer
+
+## 4.7. Architecture Diagram:
+<img width="361" height="601" alt="layer_architecture" src="https://github.com/user-attachments/assets/60d4af3d-6a1b-4a77-997b-87f1982238e2" />
 
 # 5. Interfaces Design
 
