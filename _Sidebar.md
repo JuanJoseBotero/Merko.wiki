@@ -1,3 +1,4 @@
 # Merko
+### [Home](https://github.com/JuanJoseBotero/P2/wiki)
 ## Sprints
 ### [Sprint 0](https://github.com/JuanJoseBotero/P2/wiki/Sprint-0)
