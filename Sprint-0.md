@@ -157,11 +157,169 @@ Our solution is an application that streamlines market analysis through the use 
 ## 3.1 Story Mapping
 ![User story mapping Merko](https://github.com/user-attachments/assets/14c6deba-3551-4f85-b151-d7901c3c8d73)
 
-See the board in [Miro](https://miro.com/app/live-embed/uXjVJWlM1R8=/?embedMode=view_only_without_ui&moveToViewport=-1330%2C-1369%2C2772%2C1965&embedId=21382539855)
+- See the board in [Miro](https://miro.com/app/live-embed/uXjVJWlM1R8=/?embedMode=view_only_without_ui&moveToViewport=-1330%2C-1369%2C2772%2C1965&embedId=21382539855)
 ## 3.2 Backlog
-See backlog [here](https://github.com/users/JuanJoseBotero/projects/2/views/1)
+- See backlog [here](https://github.com/users/JuanJoseBotero/projects/2/views/1)
 
 ## 3.3 Sprint 1 planning
+
+---
+
+## User Story: US01 - Prompts Catalog
+**Description:**  
+As a sales employee, I want to access a catalog of configurable prompts to analyze opportunities for growth and increased sales.
+
+### Tasks
+- Create database structure for predefined prompts  
+- Implement prompt configuration UI  
+- Display at least 5 predefined prompts  
+- Add preview functionality for each prompt  
+- Ensure navigation is visual and user-friendly  
+
+### Acceptance Criteria
+- The system must display at least 5 predefined prompts that are fully configurable.  
+- Users must be able to view the overview of each prompt before selecting it.  
+- The interface must be visual and easy to navigate.  
+
+### Effort Estimation: **LOW**  
+
+### Responsible: **Juan Jose Botero** 
+
+---
+
+## User Story: US02 - Message Parameterization
+**Description:**  
+As a user, I want to configure the parameters of each message so that the analysis adapts to the needs of my business.
+
+### Tasks
+- Design input form for parameters (geography, customer type, sector, etc.)  
+- Implement dynamic text updates while configuring  
+- Display message preview during parameterization  
+- Add optional section for additional information  
+
+### Acceptance Criteria
+- The system must display variables that the user can edit (geography, customer type, sector, among others).  
+- The message text must be dynamically updated while being configured.  
+- The system must display the message while it is being parameterized.  
+- The system must display a section where the user can optionally add additional information.  
+
+### Effort Estimation: **MEDIUM**
+
+### Responsible: **Samuel Villa**
+
+---
+
+## User Story: US03 - Analysis with AI
+**Description:**  
+As a user, I want the AI agent to generate an analysis based on my selected and parameterized prompts.
+
+### Tasks
+- Connect AI agent with parameterized prompts  
+- Ensure structured and accurate results  
+- Format results for commercial readability  
+- Test AI output for different prompt configurations  
+
+### Acceptance Criteria
+- The AI agent must return a structured and accurate analysis for each prompt.  
+- The result must be clear, accurate, and understandable for the commercial area.  
+
+### Effort Estimation: **HIGH**
+
+### Responsible: **Darieth Sanchez**
+
+---
+
+## User Story: US07 - Import and Supply Chain Analysis Prompt
+**Description:**  
+As a user, I want the AI to perform an import and supply chain analysis to better understand market dynamics and distributors.
+
+### Tasks
+- Collect and preprocess import data  
+- Implement AI analysis for packaging, containers, and categories  
+- Identify importers and volumes  
+- Analyze distributor dynamics (relationships, customer mix, etc.)  
+- Display detailed results with charts on the dashboard  
+
+### Acceptance Criteria
+- The AI must analyze the dynamics of glass imports, packaging type, containers, and product categories.  
+- The system must identify who is importing and the associated volumes.  
+- The AI must analyze distributor dynamics (relationships, customer mix, segments, and imports vs. local production).  
+- The analysis must determine whether distributor customers are potential customers for the user.  
+- The results must include granular information (competitors, customers, capacity, location, color, work family).  
+- The results must be displayed on the dashboard using appropriate graphs.  
+
+### Effort Estimation: **LOW**
+
+### Responsible: **Darieth Sanchez**
+
+---
+
+## User Story: US08 - Demand Analysis and Forecasting Prompt
+**Description:**  
+As a user, I want AI to perform demand analysis and forecasting to improve the accuracy of business planning.
+
+### Tasks
+- Gather demand-related data  
+- Train predictive models for demand forecasting  
+- Identify positive trends and risks  
+- Generate long-term demand projections  
+- Display forecast results with charts on the dashboard  
+
+### Acceptance Criteria
+- AI must analyze demand dynamics to support forecasting.  
+- The system must predict positive trends and potential risks, not just growth.  
+- AI must run predictive models to identify growth levers.  
+- The analysis must include long-term demand projections.  
+- Results must be displayed on the dashboard using appropriate graphs.  
+
+### Effort Estimation: **LOW**
+
+### Responsible: **Valentina Benitez**
+
+---
+
+## User Story: US09 - Growth Opportunity Analysis Prompt
+**Description:**  
+As a user, I want AI to identify and prioritize growth opportunities to support strategic decision-making.
+
+### Tasks
+- Collect business intelligence data  
+- Implement ranking algorithm for growth opportunities  
+- Generate insights on new products, customers, or categories  
+- Display results with clear indicators on the dashboard  
+
+### Acceptance Criteria
+- AI must prioritize and rank growth opportunities based on the data collected.  
+- The system must generate insights into the development of new products, customers, or categories.  
+- The AI must identify sources of market intelligence using analytical models.  
+- The results must be displayed with clear visual indicators on the dashboard.  
+
+### Effort Estimation: **LOW**
+
+### Responsible **Juan Jose Botero**
+
+---
+
+## User Story: NFUS16 - Testability
+**Description:**  
+As a stakeholder, I want the application to have different types of tests to ensure its proper functioning and quality.
+
+### Tasks
+- Implement unit tests for each module  
+- Create integration tests (prompts → AI → dashboard)  
+- Set up functional tests for main user flows  
+- Document test results and coverage  
+
+### Acceptance Criteria
+- Unit tests must be implemented for each module of the application, ensuring that individual functions perform as expected.  
+- Integration tests must be performed to validate that the modules interact correctly with each other (prompts → AI → dashboard).  
+- Functional tests must be performed to ensure that user flows meet the requirements established.  
+
+### Effort Estimation: **MEDIUM**
+
+### Responsible: **Valentina Benitez**
+
+---
 
 # 4. Architectural Design
 
@@ -263,3 +421,4 @@ The architecture is based on a layered architecture (4 layers) that are distribu
 ## 5.2. Prototype testing
 
 # 6. Presentation
+- See the presentation [here](https://www.canva.com/design/DAGvP5o0CXI/HS8gbfz9aHUwN3mzVDuViw/edit?utm_content=DAGvP5o0CXI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
