@@ -151,6 +151,26 @@ Our solution is an application that streamlines market analysis through the use 
 - **Refinement Process:** After the initial stakeholder meeting, additional sessions were held between the team to refine and detail the requirements further, focusing on feasibility and alignment with business objectives.
 
 ## 2.2 Background Check 
+# Competitor Analysis
+
+## 1. Tableau
+- **Access URL:** [https://www.tableau.com](https://www.tableau.com)  
+- **Description:** Displays interactive dashboards with clean and highly customizable visualizations. It is specialized in visual and interactive analysis, offering an intuitive drag-and-drop interface and pre-designed dashboards.  
+- **Differentiator:**  
+
+---
+
+## 2. Qlik Sense
+- **Access URL:** [https://www.qlik.com/us](https://www.qlik.com/us)  
+- **Description:** AI-powered analytics and robust data integration solutions tailored to meet the evolving needs of enterprise organizations.  
+- **Differentiator:**  
+
+---
+
+## 3. Dovetail
+- **Access URL:** [https://dovetail.com/](https://dovetail.com/)  
+- **Description:** AI-native software and agents that instantly turn every customer interaction into insights that drive action.  
+- **Differentiator:**  
 
 
 # 3. User Story Mapping and Product Backlog
