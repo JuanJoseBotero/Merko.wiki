@@ -1,6 +1,6 @@
-# Welcome to Cristalytics
+# Welcome to Merko
 ## About:
-Cristalytics is a tool that allows market analysts to save time when performing their analyses by using an artificial intelligence agent.
+Merko is a tool that allows market analysts to save time when performing their analyses by using an artificial intelligence agent.
 
 ## Get to know us:
 Cristalytics is currently being developed by:
