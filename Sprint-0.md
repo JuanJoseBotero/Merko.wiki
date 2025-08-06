@@ -420,7 +420,7 @@ The MVP of the project will consist of a web platform that allows users to enter
 ## 4.4. Description of the Components:
 
 ## 4.5. Components Diagram:
-<img width="2002" height="701" alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5d913cc4-d75b-445e-bc49-f45a54ddaee2" />
+<img width="1200" height="420" alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5d913cc4-d75b-445e-bc49-f45a54ddaee2" />
 
 ## 4.6. Architecture type:
 
