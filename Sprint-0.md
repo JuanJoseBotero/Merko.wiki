@@ -420,6 +420,7 @@ The MVP of the project will consist of a web platform that allows users to enter
 ## 4.4. Description of the Components:
 
 ## 4.5. Components Diagram:
+<img width="2002" height="701" alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/5d913cc4-d75b-445e-bc49-f45a54ddaee2" />
 
 ## 4.6. Architecture type:
 
@@ -434,7 +435,7 @@ The architecture is based on a layered architecture (4 layers) that are distribu
 - 4. Data access layer: Where we would use everything that can provide us with information, such as APIs with AI, web scraping, or the Google Trends API, connected to the persistence layer
 
 ## 4.7. Architecture Diagram:
-<img width="361" height="601" alt="layer_architecture" src="https://github.com/user-attachments/assets/60d4af3d-6a1b-4a77-997b-87f1982238e2" />
+<img width="761" height="441" alt="Arquitectura por Capas" src="https://github.com/user-attachments/assets/7e4f13e8-39cb-4ccf-8b2e-15cf99a01d40" />
 
 # 5. Interfaces Design
 
