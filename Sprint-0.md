@@ -419,6 +419,26 @@ The MVP of the project will consist of a web platform that allows users to enter
 
 ## 4.4. Description of the Components:
 
+**Components of the Presentation Layer:**
+
+* **prompt_selector**: Select one of the available prompts.
+* **prompt_editor**: Edit the variable fields of the selected prompt.
+* **api_service**: HTTPS connection with Django.
+* **dashboard**: Display the "opportunities" to the Sales Department.
+
+**Components of the Logic Layer:**
+
+* **controller**: Receive and respond to HTTPS requests.
+* **search_orchestrator**: Orchestrate external services.
+* **opportunity_analyzer**: Analyze information and extract opportunities.
+* **manager**: Encapsulate data access (ORM).
+
+**Components of the Persistence Layer:**
+More details in the Domain Model.
+
+**Components of the Data Access Layer:**
+External services.
+
 ## 4.5. Components Diagram:
 
 <img width="1200" height="420" alt="Diagrama de Componentes" src="https://github.com/user-attachments/assets/0ca2c888-650c-42a1-ba77-c07a08bd5c66" />
