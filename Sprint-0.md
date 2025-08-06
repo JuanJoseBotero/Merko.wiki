@@ -414,7 +414,8 @@ The MVP of the project will consist of a web platform that allows users to enter
 - The system must implement fault tolerance mechanisms so that if an external API fails (e.g., Google Trends or AI), the backend does not stop or generate fatal errors; it must deliver a friendly error message or use a fallback if possible.
 
 ## 4.3. Domain Model:
-<img width="1760" height="1360" alt="Clase UML" src="https://github.com/user-attachments/assets/87397c7b-2e54-4b27-8ea3-6a84e207d89f" />
+<img width="1185" height="914" alt="image" src="https://github.com/user-attachments/assets/c45ae907-63cd-4186-babc-2470cb4bdfee" />
+
 
 ## 4.4. Description of the Components:
 
