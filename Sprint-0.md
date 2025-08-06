@@ -155,7 +155,9 @@ Our solution is an application that streamlines market analysis through the use 
 
 # 3. User Story Mapping and Product Backlog
 ## 3.1 Story Mapping
+![User story mapping Merko](https://github.com/user-attachments/assets/14c6deba-3551-4f85-b151-d7901c3c8d73)
 
+See the board in [Miro](https://miro.com/app/live-embed/uXjVJWlM1R8=/?embedMode=view_only_without_ui&moveToViewport=-1330%2C-1369%2C2772%2C1965&embedId=21382539855)
 ## 3.2 Backlog
 See backlog [here](https://github.com/users/JuanJoseBotero/projects/2/views/1)
 
