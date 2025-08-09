@@ -79,61 +79,62 @@ Our solution is an application that streamlines market analysis through the use 
 
 ## 1.3. Target Audience and Context
 
-### 1. Usuario Cliente / Analista de Mercado
-**Perfil:** Profesionales, emprendedores o empresas que necesitan entender el mercado, tendencias y competencia.
+### 1. Customer User / Market Analyst
+**Profile:** Professionals, entrepreneurs, or companies that need to understand the market, trends, and competition.
 
-**Objetivo:** Obtener información precisa y procesada para tomar decisiones estratégicas.
+**Objective:** Obtain accurate and processed information to make strategic decisions.
 
-**Interacción:**
+**Interaction:**
 
-- Selección y personalización de plantillas de prompts.
+- Selection and customization of prompt templates.
 
-- Visualización de resultados en dashboards.
+- Viewing results in dashboards.
 
-### 2. Administrador del Sistema
-**Perfil:** Encargado técnico o de soporte de la plataforma.
+### 2. System Administrator
+**Profile:** Technical or support manager of the platform.
 
-**Objetivo:** Gestionar usuarios, plantillas, permisos y rendimiento del sistema.
+**Objective:** Manage users, templates, permissions, and system performance.
 
-**Interacción:**
+**Interaction:**
 
-- Alta, baja y modificación de cuentas.
+- Register, delete, and modify accounts.
 
-- Configuración de integraciones y fuentes de datos.
+- Configure integrations and data sources.
 
-- Monitoreo del funcionamiento.
+- Monitor performance.
 
-### 3. Desarrollador / Equipo Técnico
-**Perfil:** Equipo de desarrollo de la plataforma.
+### 3. Developer / Technical Team
+**Profile:** Platform development team.
 
-**Objetivo:** Mejorar, actualizar y mantener la aplicación.
+**Objective:** Improve, update, and maintain the application.
 
-**Interacción:**
+**Interaction:**
 
-- Implementación de nuevas funciones.
+- Implement new features.
 
-- Optimización de integraciones con APIs externas.
+- Optimize integrations with external APIs.
 
-- Mantenimiento de servidores y seguridad.
+- Maintain servers and security.
 
-### Sistemas de Software que Interactuarán
-- **Front-end Web:** React (interfaz gráfica para el usuario).
+### Software Systems that will Interact
+- **Web Front-end:** React (graphical user interface).
 
-- **Back-end:** Django y Django REST framework (procesamiento de solicitudes, manejo de lógica y APIs).
+- **Back-end:** Django and Django REST framework (request processing, logic handling, and APIs).
 
-- **Base de Datos:** MySQL (almacenamiento de datos de usuario y configuraciones).
+- **Database:** MySQL (user data and configuration storage).
 
-- **APIs de IA:** OpenAI API u otro proveedor LLM para análisis de mercado.
+- **AI APIs:** OpenAI API or other LLM provider for market analysis.
 
 
-### Hardware que Interactuará
-- **Servidor en la Nube AWS:** Aloja backend, base de datos y procesamiento.
+### Hardware that will interact
+- **AWS Cloud Server:** Hosts backend, database, and processing.
 
-- **Computador del Usuario:** Dispositivo de escritorio o portátil con navegador web.
+- **User Computer:** Desktop or laptop device with web browser.
 
-- **Dispositivos Móviles:** versión responsive del sitio.
+- **Mobile Devices:** Responsive version of the site.
 
-- **Servidores de APIs Externas:** Proveen datos de mercado en tiempo real.
+- **External API Servers:** Provide real-time market data.
+
 
 ## 1.4. Process of Interaction
 <img width="1121" height="520" alt="DiagramasP2-Diagrama de Flujo drawio" src="https://github.com/user-attachments/assets/40c4033a-2ed1-4f10-8ccf-04d249abdfd5" />
