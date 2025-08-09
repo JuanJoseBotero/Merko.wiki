@@ -79,6 +79,62 @@ Our solution is an application that streamlines market analysis through the use 
 
 ## 1.3. Target Audience and Context
 
+### 1. Usuario Cliente / Analista de Mercado
+**Perfil:** Profesionales, emprendedores o empresas que necesitan entender el mercado, tendencias y competencia.
+
+**Objetivo:** Obtener información precisa y procesada para tomar decisiones estratégicas.
+
+**Interacción:**
+
+- Selección y personalización de plantillas de prompts.
+
+- Visualización de resultados en dashboards.
+
+### 2. Administrador del Sistema
+**Perfil:** Encargado técnico o de soporte de la plataforma.
+
+**Objetivo:** Gestionar usuarios, plantillas, permisos y rendimiento del sistema.
+
+**Interacción:**
+
+- Alta, baja y modificación de cuentas.
+
+- Configuración de integraciones y fuentes de datos.
+
+- Monitoreo del funcionamiento.
+
+### 3. Desarrollador / Equipo Técnico
+**Perfil:** Equipo de desarrollo de la plataforma.
+
+**Objetivo:** Mejorar, actualizar y mantener la aplicación.
+
+**Interacción:**
+
+- Implementación de nuevas funciones.
+
+- Optimización de integraciones con APIs externas.
+
+- Mantenimiento de servidores y seguridad.
+
+### Sistemas de Software que Interactuarán
+- **Front-end Web:** React (interfaz gráfica para el usuario).
+
+- **Back-end:** Django y Django REST framework (procesamiento de solicitudes, manejo de lógica y APIs).
+
+- **Base de Datos:** MySQL (almacenamiento de datos de usuario y configuraciones).
+
+- **APIs de IA:** OpenAI API u otro proveedor LLM para análisis de mercado.
+
+
+### Hardware que Interactuará
+- **Servidor en la Nube AWS:** Aloja backend, base de datos y procesamiento.
+
+- **Computador del Usuario:** Dispositivo de escritorio o portátil con navegador web.
+
+- **Dispositivos Móviles:** versión responsive del sitio.
+
+- **Servidores de APIs Externas:** Proveen datos de mercado en tiempo real.
+
 ## 1.4. Process of Interaction
 <img width="1121" height="520" alt="DiagramasP2-Diagrama de Flujo drawio" src="https://github.com/user-attachments/assets/40c4033a-2ed1-4f10-8ccf-04d249abdfd5" />
 
@@ -461,8 +517,20 @@ The architecture is based on a layered architecture (4 layers) that are distribu
 # 5. Interfaces Design
 
 ## 5.1. Prototype
+### Home
+<img width="1280" height="832" alt="MacBook Air - 1" src="https://github.com/user-attachments/assets/bcb5809c-cdbd-4d8a-9f79-760bbabb043a" />
+
+### Prompts selection section
+<img width="1280" height="832" alt="MacBook Air - 2" src="https://github.com/user-attachments/assets/929d2ad0-7d21-46f1-ac5f-7ab8c1ae25ab" />
+
+### Prompt variable selection section
+<img width="1280" height="832" alt="MacBook Air - 3" src="https://github.com/user-attachments/assets/890d28e0-3b32-49ee-974e-3d033bbb85f6" />
+
+### Dashboard section
+<img width="1280" height="834" alt="MacBook Air - 4" src="https://github.com/user-attachments/assets/d7cd5415-4384-4e74-bdb7-e93855be54ba" />
 
 ## 5.2. Prototype testing
+https://github.com/user-attachments/assets/e64212ad-6c7b-4ae3-bcb9-b2084f0f9412
 
 # 6. Presentation
 - See the presentation [here](https://www.canva.com/design/DAGvP5o0CXI/HS8gbfz9aHUwN3mzVDuViw/edit?utm_content=DAGvP5o0CXI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
