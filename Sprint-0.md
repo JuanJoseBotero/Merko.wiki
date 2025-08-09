@@ -518,16 +518,16 @@ The architecture is based on a layered architecture (4 layers) that are distribu
 
 ## 5.1. Prototype
 ### Home
-<img width="1000" height="693" alt="MacBook Air - 1" src="https://github.com/user-attachments/assets/bcb5809c-cdbd-4d8a-9f79-760bbabb043a" />
+<img width="896" height="621" alt="MacBook Air - 1" src="https://github.com/user-attachments/assets/bcb5809c-cdbd-4d8a-9f79-760bbabb043a" />
 
 ### Prompts selection section
-<img width="1000" height="693" alt="MacBook Air - 2" src="https://github.com/user-attachments/assets/929d2ad0-7d21-46f1-ac5f-7ab8c1ae25ab" />
+<img width="896" height="621" alt="MacBook Air - 2" src="https://github.com/user-attachments/assets/929d2ad0-7d21-46f1-ac5f-7ab8c1ae25ab" />
 
 ### Prompt variable selection section
-<img width="1000" height="693" alt="MacBook Air - 3" src="https://github.com/user-attachments/assets/890d28e0-3b32-49ee-974e-3d033bbb85f6" />
+<img width="896" height="621" alt="MacBook Air - 3" src="https://github.com/user-attachments/assets/890d28e0-3b32-49ee-974e-3d033bbb85f6" />
 
 ### Dashboard section
-<img width="1000" height="693" alt="MacBook Air - 4" src="https://github.com/user-attachments/assets/d7cd5415-4384-4e74-bdb7-e93855be54ba" />
+<img width="896" height="621" alt="MacBook Air - 4" src="https://github.com/user-attachments/assets/d7cd5415-4384-4e74-bdb7-e93855be54ba" />
 
 ## 5.2. Prototype testing
 https://github.com/user-attachments/assets/e64212ad-6c7b-4ae3-bcb9-b2084f0f9412
