@@ -204,7 +204,9 @@ Our solution is an application that streamlines market analysis through the use 
 ### 2.1.2 Documentation
 - **Initial Requirements Definition:** One of the main sessions to define the overall scope and functionalities of the project took place during a meeting with the stakeholder on **July 31st**. With the permission of all attendees, the video of this meeting was recorded and shared as evidence. [Meeting Here](https://eafit-my.sharepoint.com/:v:/g/personal/svillav4_eafit_edu_co/EYuWEFumlwRClnNdrnIQTNgB--e2s4IF3aZ-gQhZANu1pg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=F5kd7g)
 - **Prioritization Technique:** The MoSCoW method was used to prioritize requirements (Must have, Should have, Could have, Won’t have). Additionally, complementary techniques such as User Story Mapping and Acceptance Criteria Workshops were applied to ensure clarity and alignment.
-- **Team Involvement:** The requirements gathering process involved the entire project team, ensuring that multiple perspectives and expertise were considered, some screenshots for evidence [here]().
+- **Team Involvement:** The requirements gathering process involved the entire project team, ensuring that multiple perspectives and expertise were considered, some screenshots for evidence:
+![evidenciap2](https://github.com/user-attachments/assets/2ca7d129-dbb0-4b49-8751-c0f3683378a1)
+![evidencia2p2](https://github.com/user-attachments/assets/ed27afa7-04e0-49d8-a043-ca4bda3af6e8)
 - **Refinement Process:** After the initial stakeholder meeting, additional sessions were held between the team to refine and detail the requirements further, focusing on feasibility and alignment with business objectives.
 
 ## 2.2 Background Check 
