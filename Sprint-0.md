@@ -121,7 +121,7 @@ Our solution is an application that streamlines market analysis through the use 
 
 - **Back-end:** Django and Django REST framework (request processing, logic handling, and APIs).
 
-- **Database:** MySQL (user data and configuration storage).
+- **Database:** dbsqlite3 (user data and configuration storage).
 
 - **AI APIs:** OpenAI API or other LLM provider for market analysis.
 
