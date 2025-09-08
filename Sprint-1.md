@@ -1,38 +1,13 @@
 Table of Contents
 =
 - [1. Executive Abstract](#1-executive-abstract)
-   - [1.1 Business Description](#11-description-of-the-problem-and-its-software-solution)
-   - [1.2 Work Team](#12-work-team)
-   - [1.3 Target Audience and Context](#13-target-audience-and-context)
-   - [1.4 Process of Interaction](#14-process-of-interaction)
-   - [1.5 Glossary](#15-glossary)
+   - [1.1 Business Description](#11-business-description)
+   - [1.2 Founders / Management team](#12-founders--management-team)
+   - [1.3 Product / Services](#13-product--services)
+   - [1.4 Target Market](#14-target-market)
+   - [1.5 Competitors](#15-competitors)
+   - [1.6 Short and Large Term Objectives](#16-short-and-large-term-objectives)
 
-- [2. Needs Assessment](#2-needs-assessment)
-   - [2.1 Functional requirements](#21-functional-requirements)
-      - [2.1.1 Requirements](#211-requirements)
-      - [2.1.2 Documentation](#212-documentation)
-   - [2.2 Background Check](#22-background-check)
-
-- [3. User Story Mapping and Product Backlog](#3-user-story-mapping-and-product-backlog)
-   - [3.1 Story Mapping](#31-story-mapping)
-   - [3.2 Backlog](#32-backlog)
-   - [3.3 Sprint 1 planning](#33-sprint-1-planning)
-
-- [4. Arquitectural Design](#4-arquitectural-design)
-   - [4.1 Scope](#41-scope)
-   - [4.2 System Dimensions and Nonfunctional Requirements](#42-system-dimensions-and-nonfunctional-requirements)
-   - [4.3 Domain Model](#43-domain-model)
-   - [4.4 Description of the Components](#44-description-of-the-components)
-   - [4.5 Components Diagram](#45-components-diagram)
-   - [4.6 Architecture type](#46-architecture-type)
-   - [4.7 Architecture Diagram](#47-architecture-diagram)
-
-
-- [5. Interfaces Design](#5-interfaces-design)
-   - [5.1 Prototype](#51-prototype)
-   - [5.2 Prototype Testing](#52-prototype-testing)
-
-- [6. Presentation](#6-presentation)
 
 # 1. Executive Abstract
 
@@ -41,5 +16,58 @@ Our project consists of an AI-powered web platform that allows companies, consul
 
 ## 1.2. Founders / Management team
 The team, consisting of four developers, has experience in different areas:
-- Experience developing web applications
-- Experience using powerful technology in frontend 
+- Developing modern web applications using advanced technologies such as React.
+- Integrating and using artificial intelligence APIs (e.g., OpenAI).
+- Web scraping techniques for obtaining and processing market data.
+- Managing technology projects focused on innovative digital solutions.
+
+The skills are complementary, combining technical expertise, user experience design, and strategic market orientation.
+
+## 1.3. Product / Services
+
+The main service is the AI-powered market analysis platform, which includes:
+
+- Predefined analysis templates: Import Analysis, Demand Analysis, Growth Opportunities, Customer Analysis, Competitive Analysis, Financial Analysis.
+- Visualization of results using bar, pie, and line charts integrated into an intuitive interface with Material UI and others libraries.
+- Flexible customization for different industries and company sizes.
+
+The innovation lies in its simplicity and speed of use, users do not need technical knowledge to obtain useful insights, which sets it apart from traditional Business Intelligence tools.
+
+## 1.4. Target Market
+
+The target market is mainly composed of:
+
+- Entrepreneurs and startups that need to validate business ideas quickly and economically.
+- Small and medium-sized enterprises (SMEs) that require accessible information to make strategic decisions without relying on external consultants.
+- Marketing and consulting agencies looking for an agile tool to complement their services.
+- Big companies and corporations that can use the platform as an internal support tool, allowing their teams to obtain quick, visual analyses before conducting more in-depth research or large-scale projects.
+
+**Strengths:** accessibility, ease of use, low cost compared to traditional tools.
+
+**Weaknesses:** compared to large-scale solutions (e.g., SEMrush, Power BI), the initial scope is more limited, although it offers greater agility and customization.
+
+## 1.5. Competitors
+
+The main competitors are:
+
+- Market analysis tools (SEMrush, Statista, Nielsen).
+- BI platforms and dashboards (Power BI, Tableau).
+- Traditional market consulting firms.
+
+Differentiation is achieved through:
+
+- AI with specific templates that simplify the process.
+- Affordable cost.
+- Immediate and visual results without a technical learning curve.
+
+## 1.6. Short and Large Term Objectives
+
+Short term (6-12 months):
+- Launch a minimum viable version with 5–6 types of analysis.
+- Attract first beta customers (SMEs and freelancers).
+- Adjust the platform based on user feedback.
+
+Long term (2-5 years):
+- Expand the range of analyses with predictive models.
+- Scale the platform regionally and internationally.
+- Position ourself as a leader in agile market analysis with AI.
