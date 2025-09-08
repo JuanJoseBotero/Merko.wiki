@@ -10,9 +10,9 @@ Table of Contents
     - [1.1.6 Short and Large Term Objectives](#116-short-and-large-term-objectives)
   - [1.2 a](#12-a)
 - [2. Business Details](#2-business-details)
-  - [2.1 History and Background]
-  - [2.2 Mission and Vision]
-  - [2.3 Values]
+  - [2.1 History and Background](#21-history-and-background)
+  - [2.2 Mission and Vision](#22-mission-and-vision)
+  - [2.3 Values](#23-values)
 - [3. Software quality](#3-software-quality)
   - [3.1 Naming conventions](#31-naming-conventions)
   - [3.2 Static code analysis](#32-static-code-analysis)
