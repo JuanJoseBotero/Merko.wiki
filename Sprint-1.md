@@ -9,7 +9,7 @@ Table of Contents
     - [1.1.5 Competitors](#115-competitors)
     - [1.1.6 Short and Large Term Objectives](#116-short-and-large-term-objectives)
   - [1.2 a](#12-a)
-- [2. Test Cases (TC)](#2-test-cases)
+- [2. Test Cases (TC)]()
 - [3. Software quality](#3-software-quality)
   - [3.1 Naming conventions](#31-naming-conventions)
   - [3.2 Static code analysis](#32-static-code-analysis)
@@ -80,6 +80,7 @@ Long term (2-5 years):
 - Position ourself as a leader in agile market analysis with AI.
 
 # 2. Test Cases (TC)
+
 ## Test Case 1: Basic navigation (US01: Prompts Catalog).
 * **Given:** The user is on the Home page.
 * **When:** The user clicks the Catalog button.
@@ -94,24 +95,41 @@ Long term (2-5 years):
 <img width="590" height="120" alt="test_categories" src="https://github.com/user-attachments/assets/de78ccf6-34c2-4559-8d11-b6809708f2be" />    
 <img width="590" height="120" alt="test_prompts" src="https://github.com/user-attachments/assets/3d130da5-46a9-4f91-aa43-b81119e28d9f" />
 
-### Test Case 2: Selection and editing of a prompt (US02: Message Parameterization).
+## Test Case 2: Selection and editing of a prompt (US02: Message Parameterization).
 * **Given:** The user sees the list of prompts in a category.
 * **When:** The user selects a prompt.
 * **Then:** The system loads the prompt with its editable fields in text boxes.
 * **When:** The user modifies at least one field.
 * **Then:** The system reflects the changes in the state (React) without errors.
-### Test Case 3: Successful request to the OpenAI API (US03: Analysis with AI).
+### Evidence:
+#### File location:
+* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_success
+* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_empty_prompt
+#### Execution:
+
+## Test Case 3: Successful request to the OpenAI API (US03: Analysis with AI).
 * **Given:** The user edits a prompt.
 * **When:** The user clicks Send.
 * **Then:** The frontend sends the edited prompt to the backend (DRF).
 * **And:** The backend sends it to the OpenAI API.
 * **And:** The system receives a valid JSON response.
 * **Then:** The frontend displays the structured JSON correctly.
-### Test Case 4: API error handling (US03: Analysis with AI).
+### Evidence:
+#### File location:
+* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_success
+* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_empty_prompt
+#### Execution:
+
+## Test Case 4: API error handling (US03: Analysis with AI).
 * **Given:** The user edits a prompt.
 * **When:** The user clicks Send.
 * **And:** The OpenAI API responds with an error (e.g., token limit, invalid API key, timeout).
 * **Then:** The backend returns a controlled error to the frontend.
+### Evidence:
+#### File location:
+* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_success
+* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_empty_prompt
+#### Execution:
 
 
 # 3. Software quality
