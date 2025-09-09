@@ -17,6 +17,10 @@ Table of Contents
     - [1.4.1 Service Description](#141-service-description)
     - [1.4.2 Value Proposition](#142-value-proposition)
     - [1.4.3 Product Lifecycle](#143-product-life-cycle)
+  - [1.5 Implementation](#15-implementation)
+    - [1.5.1 Timeline](#151-timeline)
+    - [1.5.2 Key Milestones](#152-key-milestones)
+    - [1.5.3 Required Resources](#152-required-resources)
 - [2. Test Cases (TC)]()
 - [3. Software quality](#3-software-quality)
   - [3.1 Naming conventions](#31-naming-conventions)
@@ -135,6 +139,63 @@ Merko's value proposition focuses on transforming the complexity of market analy
 
 ### 1.4.3 Service Lifecycle
 
+- **Discovery / Sign-up:** User finds the platform and creates an account.
+
+- **Onboarding / Setup:** Guided by predefined prompts, the user configures data sources (AI, web scraping, APIs).
+
+- **Active Use:** User builds customized dashboards and interprets consolidated insights for decision-making.
+
+- **Support / Updates:** Access to customer support and continuous feature improvements.
+
+- **Retention / Scaling:** User adopts Merko as a daily tool and integrates more advanced features.
+
+## 1.5 Implementation
+
+### 1.5.1
+
+The implementation plan for Merko is divided into realistic phases to ensure structured and progressive development:
+
+**Phase 1 – Design & Prototype (0–5 weeks): 12th August - 9th September**
+- UI/UX design.
+- Initial prototype with core AI functions.
+- LLM integration with customizable prompts.
+- Testing
+
+**Phase 2 – Development & Internal Testing (5-8 weeks): 9th Sempember - 30th September**
+
+- Creation of basic dashboards.
+- Web Scrapping Integration
+- Technical testing and bug fixing.
+
+**Phase 3 – Last Details and Pilot Testing (8-12 weeks): 30th September - 28th October**
+
+- Beta release.
+- Collect feedback and improve usability.
+- Launch the Web App
+
+### 1.5.2 Key Milestones
+- Functional prototype completed (Week 5).
+- Basic dashboards, Web Scrapping and APIs integrated (Week 8).
+- Pilot testing and Launch (Week 12).
+
+### 1.5.3 Required Resources
+To ensure successful implementation, the following resources are required:
+
+**Human resources:**
+- Development team (frontend, backend, AI, Architecture, Tester): Essential to build the application, ensure proper integration of language models, and maintain a scalable and secure platform.
+- UX/UI developers: Ensure the app is intuitive, visually appealing, and easy to use, enabling adoption even by non-technical users.
+
+**Technological resources:**
+
+- Cloud infrastructure (GCP/Azure, server as Django REST, APIs): Essential for ensuring availability, speed, and scalability as the user base grows, as well as being responsible for providing information through connections with APIs or LLM models.
+- Monitoring and analytics tools: Required to assess system performance, detect issues, and continuously improve user experience.
+- Licenses and frameworks: Provide an efficient and secure programming environment, ensuring compatibility with state-of-the-art AI technologies.
+
+**Financial resources:**
+
+- Investment in IA Agent: Provides high-quality, consistent answers.
+
+Justification: Each resource is essential to deliver a robust, scalable, and competitive product.
 # 2. Test Cases (TC)
 
 ## Test Case 1: Basic navigation (US01: Prompts Catalog).
