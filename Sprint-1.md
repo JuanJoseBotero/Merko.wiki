@@ -454,6 +454,11 @@ This approach keeps the workflow simple, avoids large and complex branches, and 
 - See backlog [here](https://github.com/users/JuanJoseBotero/projects/2/views/1)
 
 ## 4.2 Evidence of the ceremonies
+We held several team meetings to share progress and explain the features to others so that they could integrate these features with their own.
+![evidencias1p2](https://github.com/user-attachments/assets/0d8ef91d-68de-42c6-8cb9-dd5d180065cd)
+
+We also had a meeting with the stakeholder to review progress and receive feedback on the website.
+![preubaa](https://github.com/user-attachments/assets/a2ddcbeb-30dd-411e-b481-9085e1cd309a)
 
 # 5. Presentation
 - See the presentation [here](https://www.canva.com/design/DAGybXKZu40/3iENURFWXZqA6KJNWzt2kQ/edit?utm_content=DAGybXKZu40&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
