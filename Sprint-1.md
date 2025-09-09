@@ -103,8 +103,6 @@ Long term (2-5 years):
 * **Then:** The system reflects the changes in the state (React) without errors.
 ### Evidence:
 #### File location:
-* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_success
-* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_empty_prompt
 #### Execution:
 
 ## Test Case 3: Successful request to the OpenAI API (US03: Analysis with AI).
@@ -117,8 +115,8 @@ Long term (2-5 years):
 ### Evidence:
 #### File location:
 * Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_success
-* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_empty_prompt
 #### Execution:
+<img width="589" height="130" alt="test_openai_test_send_prompt_success" src="https://github.com/user-attachments/assets/fa3eba0f-a527-473f-aee7-ce098f9c3e0f" />
 
 ## Test Case 4: API error handling (US03: Analysis with AI).
 * **Given:** The user edits a prompt.
