@@ -8,7 +8,15 @@ Table of Contents
     - [1.1.4 Target Market](#114-target-market)
     - [1.1.5 Competitors](#115-competitors)
     - [1.1.6 Short and Large Term Objectives](#116-short-and-large-term-objectives)
-  - [1.2 a](#12-a)
+  - [1.2 Business details](#12-business-details)
+    - [1.2.1 History and Background](#121-history-and-background)
+    - [1.2.2 Mission and Vision](#122-mission-and-vision)
+    - [1.2.3 Values](#123-values)
+  - [1.3 ](#13)
+  - [1.4 Service](#14-service)
+    - [1.4.1 Service Description](#141-service-description)
+    - [1.4.2 Value Proposition](#142-value-proposition)
+    - [1.4.3 Product Lifecycle](#143-product-life-cycle)
 - [2. Test Cases (TC)]()
 - [3. Software quality](#3-software-quality)
   - [3.1 Naming conventions](#31-naming-conventions)
@@ -78,6 +86,54 @@ Long term (2-5 years):
 - Expand the range of analyses with predictive models.
 - Scale the platform regionally and internationally.
 - Position ourself as a leader in agile market analysis with AI.
+
+## 1.2 Business details
+
+### 1.2.1 History and Background
+
+The application was born from the natural drive of companies to maximize their profits, with market analysis being one of the most effective strategies to broaden their outlook and identify new opportunities. It was created in response to the lack of a platform capable of centralizing and processing information in a simpler, more visual, and efficient way—avoiding fragmented studies and the overload of irrelevant data. At the same time, it reflects the need to adopt emerging technologies, such as artificial intelligence, to foster business evolution and maintain a competitive edge in a constantly changing environment.
+
+The most significant milestones in the development of the application include the first steps toward a deep understanding of how Large Language Models (LLMs) work, discovering ways to integrate them and process their outputs, and tailoring them to specific topics while ensuring strict adherence to rules. Another key milestone was the design of a natural and intuitive user experience, allowing even non-technical users to fully leverage the benefits offered by the application.
+
+### 1.2.2 Mission and Vision
+
+Mission:
+Our mission is to transform market information analysis into clear, easy-to-understand visual insights. We aim to guide users through intuitive prompts, enabling even non-experts to interpret the results. By integrating cutting-edge techniques and technologies, we enhance efficiency so businesses can focus their time on innovation and growth.
+
+Vision:
+Our vision is to become as an innovation platform that exploit all the potencial of AI-driven market analysis, recognized for simplifying complex data and transforming it into actionable insights. We strive to be an essential tool for companies aiming to remain competitive, agile, and innovation-driven in an ever-changing global landscape.
+
+### 1.2.3 Values
+
+At Merko, we believe our principles should be reflected both in our technology and in the user experience. Our core values are:
+
+- Innovation: We embrace and develop cutting-edge technologies to transform the way information is analyzed.
+
+- Clarity: We turn complex data into simple and understandable visual insights.
+
+- Accessibility: We design tools that can be used by anyone, regardless of technical expertise.
+
+- Trust: We ensure transparency and consistency in data processing and presentation.
+
+Shared Growth: We foster the success of the businesses and professionals who rely on our platform.
+
+## 1.4 Service
+
+### 1.4.1 Service description
+
+Merko is a web application powered by an AI agent specialized in market analysis. The platform enables users to generate dynamic, visual dashboards through predefined and customizable prompts. Its main features include:
+
+- Centralization of information from multiple sources (AI, web scraping, APIs).
+
+- Presentation of results through intuitive charts and visualizations.
+
+- Simple, user-friendly interaction designed for both technical and non-technical users.
+
+### 1.4.2 Value Proposition
+
+Merko's value proposition focuses on transforming the complexity of market analysis into clear, visual, and actionable information. Unlike traditional tools that require advanced technical knowledge or multiple platforms, Merko integrates AI, web scraping, API connectivity, and visualization in one place, giving companies the ability to quickly understand and act on market changes.
+
+### 1.4.3 Service Lifecycle
 
 # 2. Test Cases (TC)
 
