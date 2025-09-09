@@ -125,9 +125,9 @@ Long term (2-5 years):
 * **Then:** The backend returns a controlled error to the frontend.
 ### Evidence:
 #### File location:
-* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_success
-* Merko/Backend/analysis/tests/test_openai.py::test_send_prompt_empty_prompt
+* Merko/Backend/analysis/tests/test_openai.py::test_send_empty_prompt
 #### Execution:
+<img width="589" height="130" alt="test_openai_test_send_empty_prompt" src="https://github.com/user-attachments/assets/04c3ef7f-87b8-4644-8976-4507c0bb702e" />
 
 
 # 3. Software quality
