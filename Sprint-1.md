@@ -195,7 +195,7 @@ To ensure successful implementation, the following resources are required:
 
 - Investment in IA Agent: Provides high-quality, consistent answers.
 
-Justification: Each resource is essential to deliver a robust, scalable, and competitive product.
+**Each resource is essential to deliver a robust, scalable, and competitive product.**
 # 2. Test Cases (TC)
 
 ## Test Case 1: Basic navigation (US01: Prompts Catalog).
