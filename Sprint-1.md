@@ -93,7 +93,7 @@ Long term (2-5 years):
 * Merko/Backend/catalog/tests/test_prompts.py
 #### Execution:
 <img width="590" height="120" alt="test_categories" src="https://github.com/user-attachments/assets/de78ccf6-34c2-4559-8d11-b6809708f2be" />    
-<img width="590" height="120" alt="test_prompts" src="https://github.com/user-attachments/assets/3d130da5-46a9-4f91-aa43-b81119e28d9f" />
+<img width="590" height="120" alt="test_prompts" src="https://github.com/user-attachments/assets/e58d749f-85e0-4719-93b1-c5fc75a13cca" />
 
 ## Test Case 2: Selection and editing of a prompt (US02: Message Parameterization).
 * **Given:** The user sees the list of prompts in a category.
