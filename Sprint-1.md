@@ -465,6 +465,8 @@ We held several team meetings to share progress and explain the features to othe
 
 We also had a meeting with the stakeholder to review progress and receive feedback on the website.
 ![preubaa](https://github.com/user-attachments/assets/a2ddcbeb-30dd-411e-b481-9085e1cd309a)
+<img width="1446" height="805" alt="image" src="https://github.com/user-attachments/assets/3b09496f-b82f-4614-a7bc-b4fe02c619af" />
+
 
 # 5. Presentation
 - See the presentation [here](https://www.canva.com/design/DAGybXKZu40/3iENURFWXZqA6KJNWzt2kQ/edit?utm_content=DAGybXKZu40&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
