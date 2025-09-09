@@ -95,15 +95,19 @@ Long term (2-5 years):
 <img width="590" height="120" alt="test_categories" src="https://github.com/user-attachments/assets/de78ccf6-34c2-4559-8d11-b6809708f2be" />    
 <img width="590" height="120" alt="test_prompts" src="https://github.com/user-attachments/assets/e58d749f-85e0-4719-93b1-c5fc75a13cca" />
 
+### Bug:
+* **Title:** Migration conflict when running tests with pytest-django.
+* **Description:** When running tests with pytest, an error occurs during the test database setup phase. The traceback indicates a migration conflict in the catalog app.
+* **Solution:** python manage.py makemigrations --merge
+<img width="589" height="26" alt="bug" src="https://github.com/user-attachments/assets/6932fd0c-faa2-4030-8658-7007903c69bf" />
+
+
 ## Test Case 2: Selection and editing of a prompt (US02: Message Parameterization).
 * **Given:** The user sees the list of prompts in a category.
 * **When:** The user selects a prompt.
 * **Then:** The system loads the prompt with its editable fields in text boxes.
 * **When:** The user modifies at least one field.
 * **Then:** The system reflects the changes in the state (React) without errors.
-### Evidence:
-#### File location:
-#### Execution:
 
 ## Test Case 3: Successful request to the OpenAI API (US03: Analysis with AI).
 * **Given:** The user edits a prompt.
