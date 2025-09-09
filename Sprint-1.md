@@ -433,6 +433,12 @@ npx eslint .
 npx prettier --check .
 npx prettier --write .
 ```
+Below are some examples of how tools help achieve standards.
+![black](https://github.com/user-attachments/assets/3dcb76a0-5573-41af-8f37-da1f44a91626)
+![flakecatalog](https://github.com/user-attachments/assets/7f4909c7-329f-457b-9d1c-400142c6004b)
+![pruebaprecommit](https://github.com/user-attachments/assets/5672174d-748a-4b2e-93ef-25e2ea20069e)
+
+
 ## 3.3. Branching Strategy in Merko
 Instead of using heavy strategies like **GitFlow**, the team adopted a lightweight and agile approach.  
 Each new feature, fix, or task is developed in a **short-lived branch**, with a prefix indicating the type of work.
