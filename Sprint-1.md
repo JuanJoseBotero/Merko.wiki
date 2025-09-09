@@ -12,7 +12,11 @@ Table of Contents
     - [1.2.1 History and Background](#121-history-and-background)
     - [1.2.2 Mission and Vision](#122-mission-and-vision)
     - [1.2.3 Values](#123-values)
-  - [1.3 ](#13)
+  - [1.3 Market Analysis](#13-market-analysis)
+    - [1.3.1 Market Research](#131-market-research)
+    - [1.3.2 Market Segmentation](#132-market-segmentation)
+    - [1.3.3 Target Customers](#133-target-customers)
+    - [1.3.4 Competitor Analysis](#134-competitors-analysis)
   - [1.4 Service](#14-service)
     - [1.4.1 Service Description](#141-service-description)
     - [1.4.2 Value Proposition](#142-value-proposition)
@@ -120,6 +124,44 @@ At Merko, we believe our principles should be reflected both in our technology a
 - Trust: We ensure transparency and consistency in data processing and presentation.
 
 Shared Growth: We foster the success of the businesses and professionals who rely on our platform.
+
+## 1.3 Market Analysis
+
+### 1.3.1 Market Research
+
+The platform is developed from the identification of a clear need: democratizing access to reliable and fast market analysis.
+- Reliable and updated sources are used (public databases, external APIs, consumption trends, data obtained via web scraping).
+- The research reflects the breadth of the market, considering entrepreneurs, SMEs, and large corporations.
+
+### 1.3.2 Market Segmentation
+
+The market is segmented into three main groups:
+
+- Startups and entrepreneurs → need quick validation of business ideas.
+- SMEs and consulting/marketing agencies → seek accessible and visual information for strategic decisions.
+- Large companies / corporations → use the tool as an agile support system in early research phases or as a complement to existing BI systems.
+
+Each segment has specific needs: speed, accessibility, customization, and cost reduction in market research.
+
+### 1.3.3 Target Customers
+
+Our target customers are companies and professionals who need to accelerate strategic decision-making based on data.
+
+- Startups → gain immediate insights without investing in expensive consultancies.
+- SMEs → improve competitiveness with accessible and visual analysis.
+- Large enterprises → provide internal teams with an agile tool to explore markets and generate hypotheses before large-scale studies.
+
+The platform generates relevant insights about behaviors, preferences, and consumption trends, customizable to each industry through AI prompt templates.
+
+### 1.3.4 Competitors Analysis
+
+The competitive landscape shows that companies currently rely on established tools and services such as SEMrush, Statista, and Nielsen for market analysis, or on business intelligence platforms like Power BI and Tableau. In addition, many organizations still work with traditional consulting firms to access detailed reports and strategic insights.
+
+**Competitors Strenghts:** These competitors excel in providing comprehensive data and advanced features
+
+**Weaknesses compared to our proposal:** They face limitations in terms of cost, complexity, and accessibility
+
+Our competitive advantage lies in offering an agile, flexible, and accessible service that adapts to SMEs as well as large corporations.
 
 ## 1.4 Service
 
