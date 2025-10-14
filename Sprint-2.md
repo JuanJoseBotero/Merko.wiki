@@ -82,6 +82,76 @@ If the top navigation bar and main buttons are well labeled, users will correctl
 
 ---
 
+### **Hypothesis #2: Creating dashboards effectively and efficiently**
+If the process of creating dashboards in Merko has clear steps and visual feedback at each stage, users will be able to create a dashboard with 10 prompts correctly in less than 5 minutes, without requiring assistance from the moderator.
+
+#### Preliminary questions
+1. Have you created dashboards or reports on other platforms (such as Power BI, Google Data Studio, etc.)?  
+2. What would you expect to find in an interface for creating analysis dashboards?  
+
+#### Task #2
+**Scenario:** You want to create a custom dashboard with the prompts topics that are the most relevant to the company's sales team.  
+**Instruction:** Create a new dashboard and add 10 prompts from the catalog, including at least one from each available category.  
+
+#### Follow-up questions
+1. Was it easy to figure out how to create a new dashboard?  
+2. Did you have any difficulties selecting or adding prompts? Which ones?  
+3. Did the system give you enough feedback to know that the prompts had been added correctly?  
+4. Would you change anything in the creation process to make it more agile or clear?  
+
+#### Evaluation Criteria
+- 2 out of 3 users complete the task correctly and without help from the moderator.  
+- At least one user completes the task in less than 5 minutes.  
+- Maximum number of errors per user: 2  
+
+---
+
+### **Hypothesis #3: Understanding and using the dashboard**
+If the dashboard design presents the data clearly, with intuitive labels and consistent visualizations, users will understand the information and be able to correctly interpret the results of the prompts in less than 2 minutes.
+
+#### Preliminary Questions
+1. What type of graphs or metrics do you find most useful for interpreting market information?  
+2. What do you find easiest to understand: tables, graphs, or visual indicators (percentages, icons, colors)?  
+3. What would you expect to see in a market analysis dashboard for your sales area?  
+
+#### Task #3
+**Scenario:** You want to analyze market behavior based on the aggregated prompts.  
+**Instruction:** Review the dashboard you just created and determine the most important graph in the analysis.  
+
+#### Follow-up questions
+1. Did you find it easy to understand the information presented in the dashboard?  
+2. Did the graphs and labels help you interpret the data quickly?  
+3. Were there any elements or terms you did not understand?  
+4. Would you use this dashboard to make decisions in your company?  
+
+#### Evaluation Criteria
+- 2 out of 3 users correctly interpret the conclusions presented.  
+- Average time less than 2 minutes.  
+
+---
+
+## 7. SUS (System Usability Scale) Questionnaire [After the test]
+Participants will rate each statement on a scale from **1 (Strongly disagree)** to **5 (Strongly agree):**
+
+1. I would like to use this application frequently.  
+2. I found the application unnecessarily complex. *(Reverse)*  
+3. I found the application easy to use.  
+4. I needed help from someone else to use the application. *(Reverse)*  
+5. The application's features were well integrated.  
+6. I found the application to be too inconsistent. *(Reverse)*  
+7. I learned how to use the application quickly.  
+8. I found the application cumbersome to use. *(Reverse)*  
+9. I felt confident using the app.  
+10. I needed to learn many new things before I could use the app. *(Reverse)*  
+
+**Calculating the SUS Score:**  
+- Add up the responses to the odd-numbered statements and then subtract 5.  
+- Add the responses to the even-numbered statements and subtract that total from 25.  
+- Add both results and multiply by 2.5.  
+
+A **SUS score ≥ 68%** indicates a positive experience.
+
+---
 
 # 3. Automated Software Testing
 
