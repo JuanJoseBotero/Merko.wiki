@@ -209,4 +209,5 @@ A **SUS score ≥ 68%** indicates a positive experience.
 <img width="1232" height="273" alt="image" src="https://github.com/user-attachments/assets/1e5ac174-61c7-4ccf-94da-0b26c7f318bd" />
 
 
-
+# 4. Presentation
+See the presentation [here](https://www.canva.com/design/DAG1sj6pDRE/d6XHXq1N09-y2ZKCmhxIjw/edit?utm_content=DAG1sj6pDRE&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
