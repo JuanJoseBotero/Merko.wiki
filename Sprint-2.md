@@ -1,3 +1,88 @@
+# 2. Usability Testing Protocol
+
+## Project Name
+**Merko**
+
+---
+
+## 1. Main Objective
+To evaluate the usability and effectiveness of the **Merko** web application, the intelligent market analyzer, in order to ensure an effective, efficient, and satisfactory experience for end users.
+
+---
+
+## 2. Methodology
+Tests will be conducted with three representative users from the sales and data analysis areas. Each participant will complete specific tasks within the system while times, errors, satisfaction levels, and ease of use are measured.  
+The tests will be observed and recorded to analyze behaviors and interaction patterns.
+
+### Equipment and Tools
+- 3 laptops with access to Merko  
+- Stopwatch  
+- Screen and voice recording  
+- 10-question SUS (System Usability Scale) questionnaire  
+
+---
+
+## 3. Test Logistics
+- **Location:** Classroom, EAFIT University (Block 20, Room 315A).  
+- **Date:** To be determined  
+- **Time:**  
+  - Test preparation: 1:00 p.m.  
+  - Start of test with users: 1:30 p.m.  
+
+### Roles and Responsibilities
+- **1 main moderator:** guides the session and asks questions.
+- **1 note-taker:** take notes of the answers.  
+- **2 observers:** record metrics and errors.  
+- **3 users:** participants from the sales and business analysis area.  
+
+---
+
+## 4. Sample
+- **2 Peldar sales analysts:** Responsible for the company's marketing.  
+- **1 direct manager:** Peldar representative.  
+
+---
+
+## 5. Session Activity Flow
+1. Technical preparation and connection check.  
+2. **User contextualization:**  
+   - Explanation of the purpose of the study.  
+   - General instructions about the test.  
+3. **Test execution:**  
+   - Assignment of tasks.  
+   - Recording of times, errors, and observations.  
+   - Application of pre- and post-questions.  
+4. Application of the SUS questionnaire.  
+5. Thank you and closing of the session.  
+
+---
+
+## 6. Hypotheses, Tasks, and Questions
+
+### **Hypothesis #1: Navigation and feature discovery**
+If the top navigation bar and main buttons are well labeled, users will correctly identify key sections in less than 30 seconds, increasing efficiency and reducing frustration when navigating the system.
+
+#### Preliminary Questions
+1. When using a new platform, what do you look for first to orient yourself within it?  
+2. What elements do you find most useful for identifying sections of an application (icons, text, colors, position)?  
+3. How important do you think it is for a platform to have clear labels or names on buttons?  
+
+#### Task #1
+**Scenario:** You want to find the prompt catalog.  
+**Instruction:** Navigate through Merko until you find the “Demand Analysis” category within the prompt catalog.  
+
+#### Follow-up questions
+1. Was it easy to identify where to go to find the section with the prompts?  
+2. Did you have to click in several places before getting to the right one?  
+3. How intuitive did you find the navigation in general?  
+
+#### Evaluation Criteria
+- 2 out of 3 users complete the task correctly and without help from the moderator.  
+- Users complete the task in an average time of between 15 and 30 seconds.  
+
+---
+
+
 # 3. Automated Software Testing
 
 | Test Case | Functionality       | Test Type     | Justification                                                                 |
