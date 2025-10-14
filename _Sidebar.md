@@ -3,3 +3,4 @@
 ## Sprints
 ### [Sprint 0](https://github.com/JuanJoseBotero/P2/wiki/Sprint-0)
 ### [Sprint 1](https://github.com/JuanJoseBotero/Merko/wiki/Sprint-1)
+### [Sprint 2](https://github.com/JuanJoseBotero/Merko/wiki/Sprint-2)
