@@ -130,6 +130,28 @@ If the dashboard design presents the data clearly, with intuitive labels and con
 
 ---
 
+### **Hypothesis #4: Registration**
+If the registration and login forms are simple, intuitive, and provide clear feedback (error messages and validation hints), users will be able to successfully create an account and log in using their username, email, and password in less than a minute.
+
+#### Preliminary Questions
+1. What information do you usually expect to provide when creating an account on a web platform?
+2. What would make the registration or login process feel secure and trustworthy to you?
+
+#### Task #4
+**Scenario:** You are a new user accessing Merko for the first time.
+**Instruction:** Create an account using your username, email, and password, then log in to the platform.
+
+#### Follow-up questions
+1. Was it easy to understand how to register and log in?
+2. How confident do you feel that your information is secure in this process?
+
+#### Evaluation Criteria
+- 2 out of 3 users successfully register and log in without external help.
+- Average completion time less than 1 minute.
+- Users report a confidence level of 4/5 or higher regarding data security and clarity.
+
+---
+
 ## 7. SUS (System Usability Scale) Questionnaire [After the test]
 Participants will rate each statement on a scale from **1 (Strongly disagree)** to **5 (Strongly agree):**
 
