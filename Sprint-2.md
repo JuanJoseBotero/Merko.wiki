@@ -201,63 +201,63 @@
     <tbody>
         <tr>
             <th>Expected customers or sales</th>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>5</td>
+            <td>8</td>
+            <td>12</td>
+            <td>20</td>
+            <td>30</td>
+            <td>45</td>
+            <td>60</td>
+            <td>80</td>
+            <td>100</td>
+            <td>120</td>
+            <td>135</td>
+            <td>150</td>
         </tr>
         <tr>
             <th>Income</th>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>$950 USD</td>
+            <td>$1520 USD</td>
+            <td>$2280 USD</td>
+            <td>$3800 USD</td>
+            <td>$5700 USD</td>
+            <td>$8550 USD</td>
+            <td>$11400 USD</td>
+            <td>$15200 USD</td>
+            <td>$19000 USD</td>
+            <td>$22800 USD</td>
+            <td>$25650 USD</td>
+            <td>$28500 USD</td>
         </tr>
         <tr>
             <th>Expenses</th>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>$445 USD</td>
+            <td>$457 USD</td>
+            <td>$473 USD</td>
+            <td>$505 USD</td>
+            <td>$545 USD</td>
+            <td>$605 USD</td>
+            <td>$665 USD</td>
+            <td>$745 USD</td>
+            <td>$825 USD</td>
+            <td>$905 USD</td>
+            <td>$965 USD</td>
+            <td>$1025 USD</td>
         </tr>
         <tr>
             <th>Total</th>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
+            <td>$505 USD</td>
+            <td>$1063 USD</td>
+            <td>$1807 USD</td>
+            <td>$3295 USD</td>
+            <td>$5155 USD</td>
+            <td>$7945 USD</td>
+            <td>$10735 USD</td>
+            <td>$14455 USD</td>
+            <td>$18175 USD</td>
+            <td>$21895 USD</td>
+            <td>$24685 USD</td>
+            <td>$27475 USD</td>
         </tr>
     </tbody>
 </table>
