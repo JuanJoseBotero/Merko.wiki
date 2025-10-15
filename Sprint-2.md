@@ -215,7 +215,7 @@
             <td>150</td>
         </tr>
         <tr>
-            <th>Income</th>
+            <th>Revenues</th>
             <td>$3705055 COP (950 USD)</td>
             <td>$5928090 COP (1520 USD)</td>
             <td>$889133 COP (2280 USD)</td>
