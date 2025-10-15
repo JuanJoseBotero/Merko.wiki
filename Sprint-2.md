@@ -262,6 +262,9 @@
     </tbody>
 </table>
 
+### 1.2.5 Balance and break-even point
+
+
 # 2. Usability Testing Protocol
 
 ## Project Name
