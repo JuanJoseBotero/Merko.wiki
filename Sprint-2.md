@@ -162,20 +162,20 @@
 <table>
     <thead>
         <th>Service</th>
-        <th>approximate monthly value</th>
+        <th>monthly value</th>
     </thead>
     <tbody>
         <tr>
             <th>Access to OpenAI API (GPT-5)</th>
-            <td>$25 USD</td>
+            <td>$97500 COP (25 USD)</td>
         </tr>
         <tr>
             <th>Financial market web scraping</th>
-            <td>$100 USD</td>
+            <td>$390000 COP (100 USD)</td>
         </tr>
         <tr>
             <th>SaaS platform and advanced visualization</th>
-            <td>$65 USD</td>
+            <td>$253500 COP (65 USD)</td>
         </tr>
     </tbody>
 </table>
@@ -216,48 +216,48 @@
         </tr>
         <tr>
             <th>Income</th>
-            <td>$950 USD</td>
-            <td>$1520 USD</td>
-            <td>$2280 USD</td>
-            <td>$3800 USD</td>
-            <td>$5700 USD</td>
-            <td>$8550 USD</td>
-            <td>$11400 USD</td>
-            <td>$15200 USD</td>
-            <td>$19000 USD</td>
-            <td>$22800 USD</td>
-            <td>$25650 USD</td>
-            <td>$28500 USD</td>
+            <td>$3705055 COP (950 USD)</td>
+            <td>$5928090 COP (1520 USD)</td>
+            <td>$889133 COP (2280 USD)</td>
+            <td>$14820222 COP (3800 USD)</td>
+            <td>$22230334 COP (5700 USD)</td>
+            <td>$33345501 COP (8550 USD)</td>
+            <td>$44460668 COP (11400 USD)</td>
+            <td>$59280891 COP (15200 USD)</td>
+            <td>$74101114 COP (19000 USD)</td>
+            <td>$88921337 COP (22800 USD)</td>
+            <td>$100036504 COP (25650 USD)</td>
+            <td>$111151671 COP (28500 USD)</td>
         </tr>
         <tr>
             <th>Expenses</th>
-            <td>$445 USD</td>
-            <td>$457 USD</td>
-            <td>$473 USD</td>
-            <td>$505 USD</td>
-            <td>$545 USD</td>
-            <td>$605 USD</td>
-            <td>$665 USD</td>
-            <td>$745 USD</td>
-            <td>$825 USD</td>
-            <td>$905 USD</td>
-            <td>$965 USD</td>
-            <td>$1025 USD</td>
+            <td>$1735526 COP (445 USD)</td>
+            <td>$1782326 COP (457 USD)</td>
+            <td>$1844727 COP (473 USD)</td>
+            <td>$1969529 COP (505 USD)</td>
+            <td>$2125531 COP (545 USD)</td>
+            <td>$2359535 COP (605 USD)</td>
+            <td>$2593539 COP (665 USD)</td>
+            <td>$2905543 COP (745 USD)</td>
+            <td>$3217548 COP (825 USD)</td>
+            <td>$3529553 COP (905 USD)</td>
+            <td>$3763556 COP (965 USD)</td>
+            <td>$3997560 COP (1025 USD)</td>
         </tr>
         <tr>
             <th>Total</th>
-            <td>$505 USD</td>
-            <td>$1063 USD</td>
-            <td>$1807 USD</td>
-            <td>$3295 USD</td>
-            <td>$5155 USD</td>
-            <td>$7945 USD</td>
-            <td>$10735 USD</td>
-            <td>$14455 USD</td>
-            <td>$18175 USD</td>
-            <td>$21895 USD</td>
-            <td>$24685 USD</td>
-            <td>$27475 USD</td>
+            <td>$1969529 COP (505 USD)</td>
+            <td>$4145762 COP (1063 USD)</td>
+            <td>$7047406 COP (1807 USD)</td>
+            <td>$12850693 COP (3295 USD)</td>
+            <td>$20104802 COP (5155 USD)</td>
+            <td>$30985966 COP (7945 USD)</td>
+            <td>$41867129 COP (10735 USD)</td>
+            <td>$56375347 COP (14455 USD)</td>
+            <td>$70883566 COP (18175 USD)</td>
+            <td>$85391784 COP (21895 USD)</td>
+            <td>$96272948 COP (24685 USD)</td>
+            <td>$107154111 COP (27475 USD)</td>
         </tr>
     </tbody>
 </table>
