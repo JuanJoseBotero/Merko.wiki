@@ -264,6 +264,10 @@
 
 ### 1.2.5 Balance and break-even point
 
+The graph below shows how, from the first month, revenues exceed expenses. The break-even point is exceeded from the outset and profitability increases month by month, suggesting an efficient cost structure for the premium service offered (Access to OpenAI API, Financial market web scraping, SaaS platform and advanced visualization).
+
+<img width="1244" height="830" alt="image" src="https://github.com/user-attachments/assets/970c5f7e-50c8-4542-8855-7684e8f41f0e" />
+
 
 # 2. Usability Testing Protocol
 
