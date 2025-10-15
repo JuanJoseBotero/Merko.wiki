@@ -1,3 +1,152 @@
+# 1. Business Plan
+
+## 1.1. Marketing and Sales Strategy
+
+## 1.2. Finance
+
+### 1.2.1. Pre-operational Budget
+
+<table>
+    <thead>
+        <th>Items</th>
+        <th>Sources</th>
+        <th></th>
+        <th>Total</th>
+    </thead>
+    <thead>
+        <th></th>
+        <th>Own funds (entrepreneurial team)</th>
+        <th>Other sources (incubator, university, or external support)</th>
+        <th></th>
+    </thead>
+    <tbody>
+        <tr>
+            <th>PERSONNEL</th>
+            <td>24,000,000 COP (6,000 USD) — work of the 4 team members (full-stack development, UI/UX, AI agent, testing) over 6 months</td>
+            <td>—</td>
+            <td>24,000,000 COP (6,000 USD)</td>
+        </tr>
+        <tr>
+            <th>EQUIPMENT</th>
+            <td>6,000,000 COP (1,500 USD) — use of personal laptops, component upgrades, and peripherals</td>
+            <td>2,000,000 COP (500 USD) — cloud server support</td>
+            <td>8,000,000 COP (2,000 USD)</td>
+        </tr>
+        <tr>
+            <th>SOFTWARE</th>
+            <td>1,200,000 COP (300 USD) — licenses and subscriptions (GitHub Pro, Figma, ChatGPT, AI tools)</td>
+            <td>800,000 COP (200 USD) — domain and hosting (1 year)</td>
+            <td>2,000,000 COP (500 USD)</td>
+        </tr>
+        <tr>
+            <th>MATERIALS</th>
+            <td>500,000 COP (125 USD) — printed materials, presentation assets, and promotional supplies</td>
+            <td>—</td>
+            <td>500,000 COP (125 USD)</td>
+        </tr>
+        <tr>
+            <th>FIELD WORK / USER RESEARCH</th>
+            <td>600,000 COP (150 USD) — interviews and testing with potential users and companies</td>
+            <td>—</td>
+            <td>600,000 COP (150 USD)</td>
+        </tr>
+        <tr>
+            <th>BIBLIOGRAPHIC MATERIAL</th>
+            <td>300,000 COP (75 USD) — technical references, books, and AI/market analysis papers</td>
+            <td>—</td>
+            <td>300,000 COP (75 USD)</td>
+        </tr>
+        <tr>
+            <th>PUBLICATIONS, PATENTS OR SOFTWARE REGISTRATION</th>
+            <td>600,000 COP (150 USD) — brand or software registration at the Chamber of Commerce</td>
+            <td>—</td>
+            <td>600,000 COP (150 USD)</td>
+        </tr>
+        <tr>
+            <th>TECHNICAL SERVICES</th>
+            <td>—</td>
+            <td>3,200,000 COP (800 USD) — security audit, AI mentoring, and deployment consulting</td>
+            <td>3,200,000 COP (800 USD)</td>
+        </tr>
+        <tr>
+            <th>TRAVEL</th>
+            <td>—</td>
+            <td>1,200,000 COP (300 USD) — project presentations and participation in university or startup events</td>
+            <td>1,200,000 COP (300 USD)</td>
+        </tr>
+        <tr>
+            <th>TOTAL</th>
+            <td>33,200,000 COP (8,300 USD)</td>
+            <td>7,200,000 COP (1,800 USD)</td>
+            <td>40,400,000 COP (10,100 USD)</td>
+        </tr>
+    </tbody>
+</table>
+
+### 1.2.2. Operational Budget
+
+### Fixed Costs ( Montly )
+
+<table>
+    <thead>
+        <th>Item</th>
+        <th>Montly Value</th>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Platform hosting and cloud server</th>
+            <td>400,000 COP (100 USD)</td>
+        </tr>
+        <tr>
+            <th>Domain and software licenses</th>
+            <td>200,000 COP (50 USD)</td>
+        </tr>
+        <tr>
+            <th>Internet and utilities</th>
+            <td>200,000 COP (50 USD)</td>
+        </tr>
+        <tr>
+            <th>Technical support & maintenance</th>
+            <td>600,000 COP (150 USD)</td>
+        </tr>
+        <tr>
+            <th>Administrative and legal expenses</th>
+            <td>300,000 COP (75 USD)</td>
+        </tr>
+        <tr>
+            <th>Total Fixed Costs</th>
+            <th>1,700,000 COP (425 USD)</th>
+        </tr>
+    </tbody>
+</table>
+
+### Variable Costs ( Per request of the user )
+
+<table>
+    <thead>
+        <th>Item</th>
+        <th>Value per request / client </th>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Cloud processing (AI model execution cost)</th>
+            <td>4,000 COP (1 USD)</td>
+        </tr>
+        <tr>
+            <th>Database storage usage</th>
+            <td>4,000 COP (1 USD)</td>
+        </tr>
+        <tr>
+            <th>API or third-party data access</th>
+            <td>8,000 COP (2 USD)</td>
+        </tr>
+        <tr>
+            <th>Total Variable Cost per client</th>
+            <th>16,000 COP (4 USD)</th>
+        </tr>
+    </tbody>
+</table>
+
 # 2. Usability Testing Protocol
 
 ## Project Name
