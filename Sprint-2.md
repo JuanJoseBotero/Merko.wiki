@@ -157,6 +157,111 @@
     </tbody>
 </table>
 
+### 1.2.3. Services offered and costs per client
+
+<table>
+    <thead>
+        <th>Service</th>
+        <th>approximate monthly value</th>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Access to OpenAI API (GPT-5)</th>
+            <td>$25 USD</td>
+        </tr>
+        <tr>
+            <th>Financial market web scraping</th>
+            <td>$100 USD</td>
+        </tr>
+        <tr>
+            <th>SaaS platform and advanced visualization</th>
+            <td>$65 USD</td>
+        </tr>
+    </tbody>
+</table>
+
+### 1.2.4. Projection for the first year of operation
+
+<table>
+    <thead>
+        <th>Month</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>10</th>
+        <th>11</th>
+        <th>12</th>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Expected customers or sales</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>Income</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>Expenses</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <th>Total</th>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
 # 2. Usability Testing Protocol
 
 ## Project Name
