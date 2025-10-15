@@ -2,6 +2,16 @@
 
 ## 1.1. Marketing and Sales Strategy
 
+- **Educational content:** Create articles, blogs, webinars, and videos explaining how AI and web scraping improve market analysis and decision-making, showcasing use cases and practical tutorials.
+
+- **Live demonstrations and free trials:** Offer access to a trial version or hold online workshops showcasing features such as interactive graph generation to attract potential users.
+
+- **SEO and SEM:** Optimize the website for search engines and leverage paid ad campaigns (Google Ads, LinkedIn Ads) targeting relevant keywords such as “AI market analysis,” “financial web scraping,” and “real-time market charts.”
+
+- **Referral and influencer strategies:** Collaborate with influencers in the financial sector and popular analysts on social media, offering them premium access in exchange for reviews, recommendations, or comparisons with traditional tools.
+
+- **Participation in events and trade shows:** Present the app at technology, fintech, AI, and finance conferences, both in person and virtually, to connect with potential institutional clients and end users.
+
 ## 1.2. Finance
 
 ### 1.2.1. Pre-operational Budget
