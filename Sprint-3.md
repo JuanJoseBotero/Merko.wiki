@@ -40,7 +40,7 @@ The manual tests were divided into three main sections, each corresponding to a 
         <tr>
             <td><strong>TC-4</strong></td>
             <td><strong>Dashboard Creation with Edited Prompts (Authenticated)</strong>: Verify the creation and redirection flow after editing and selecting <em>prompts</em>.</td>
-            <td>User <strong>IS</strong> logged in and has completed <em>prompt</em> editing (TC-1.3).</td>
+            <td>User <strong>IS</strong> logged in and has completed <em>prompt</em> editing (TC-3).</td>
             <td>1. Go to the option to create a <em>dashboard</em>.<br>2. Assign a unique name to the <em>dashboard</em>.<br>3. Confirm the creation.</td>
             <td>The <em>dashboard</em> is successfully created. <br> The system automatically redirects to the newly created <em>dashboard</em>.</td>
             <td>After editing and querying the <em>prompts</em>, I can name and create a new <em>dashboard</em> and the system correctly redirects me to it.</td>
@@ -48,7 +48,7 @@ The manual tests were divided into three main sections, each corresponding to a 
         <tr>
             <td><strong>TC-5</strong></td>
             <td><strong>Data and Diagram Consistency in Dashboard (Authenticated)</strong> : Verify the coherence of the information displayed in a specific <em>dashboard</em>.</td>
-            <td>User <strong>IS</strong> logged in and is on a <em>dashboard</em> (e.g., the one created in TC-1.4).</td>
+            <td>User <strong>IS</strong> logged in and is on a <em>dashboard</em> (e.g., the one created in TC-4).</td>
             <td>1. Observe the charts and data on the <em>dashboard</em>.<br>2. Compare the information with the selected <em>prompts</em> that compose it.</td>
             <td>The charts and data displayed are coherent and directly correlate with the content and responses of the selected <em>prompts</em>.</td>
             <td>When on a specific <em>dashboard</em>, the displayed data and charts are consistent and reflect the information from the <em>prompts</em> that comprise it.</td>
