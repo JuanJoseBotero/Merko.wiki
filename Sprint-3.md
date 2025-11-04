@@ -29,7 +29,7 @@
         </tr>
         <tr>
             <td><strong>TC-1.3</strong></td>
-            <td><strong>Editing and AI Query of Selected Prompts</strong> (Authenticated): Verify the sequence of selection, individual editing, and AI query for a batch of 5 <em>prompts</em>.</td>
+            <td><strong>Editing and AI Query of Selected Prompts (Authenticated)</strong> : Verify the sequence of selection, individual editing, and AI query for a batch of 5 <em>prompts</em>.</td>
             <td>User <strong>IS</strong> logged in.</td>
             <td>1. Select 5 <em>prompts</em> to query the AI.<br>2. Access the editing mode.<br>3. Edit the first <em>prompt</em>.<br>4. Save changes and proceed to the next <em>prompt</em> in the batch.<br>5. Verify that the edited <em>prompt</em> is automatically sent to the AI.<br>6. Repeat for all 5 <em>prompts</em>.</td>
             <td>After selecting 5 <em>prompts</em>, the user can edit them one by one. <br> When proceeding to the next, the previous <em>prompt</em> is sent to the AI and a response is received before continuing with the editing of the next one.</td>
@@ -37,7 +37,7 @@
         </tr>
         <tr>
             <td><strong>TC-1.4</strong></td>
-            <td><strong>Dashboard Creation with Edited Prompts</strong> (Authenticated): Verify the creation and redirection flow after editing and selecting <em>prompts</em>.</td>
+            <td><strong>Dashboard Creation with Edited Prompts (Authenticated)</strong>: Verify the creation and redirection flow after editing and selecting <em>prompts</em>.</td>
             <td>User <strong>IS</strong> logged in and has completed <em>prompt</em> editing (TC-1.3).</td>
             <td>1. Go to the option to create a <em>dashboard</em>.<br>2. Assign a unique name to the <em>dashboard</em>.<br>3. Confirm the creation.</td>
             <td>The <em>dashboard</em> is successfully created. <br> The system automatically redirects to the newly created <em>dashboard</em>.</td>
@@ -45,7 +45,7 @@
         </tr>
         <tr>
             <td><strong>TC-1.5</strong></td>
-            <td><strong>Data and Diagram Consistency in Dashboard</strong> (Authenticated): Verify the coherence of the information displayed in a specific <em>dashboard</em>.</td>
+            <td><strong>Data and Diagram Consistency in Dashboard (Authenticated)</strong> : Verify the coherence of the information displayed in a specific <em>dashboard</em>.</td>
             <td>User <strong>IS</strong> logged in and is on a <em>dashboard</em> (e.g., the one created in TC-1.4).</td>
             <td>1. Observe the charts and data on the <em>dashboard</em>.<br>2. Compare the information with the selected <em>prompts</em> that compose it.</td>
             <td>The charts and data displayed are coherent and directly correlate with the content and responses of the selected <em>prompts</em>.</td>
@@ -53,7 +53,7 @@
         </tr>
         <tr>
             <td><strong>TC-1.6</strong></td>
-            <td><strong>API Dashboard for Specific Product</strong> (Unauthenticated): Verify the access and functionality of the API <em>dashboard</em> for product data without authentication.</td>
+            <td><strong>API Dashboard for Specific Product (Unauthenticated)</strong> : Verify the access and functionality of the API <em>dashboard</em> for product data without authentication.</td>
             <td>User is <strong>NOT</strong> logged in.</td>
             <td>1. Navigate to the "current dashboard" section (API dashboard).<br>2. Verify that product information is displayed.<br>3. Verify the presence and accuracy of specific diagrams and data consumed by the API.</td>
             <td>The API <em>dashboard</em> loads without the need for login. <br> The specific product data and diagrams, sourced from an API consumption, are displayed correctly.</td>
