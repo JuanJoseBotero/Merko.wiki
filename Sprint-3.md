@@ -1,5 +1,5 @@
 # Manual tests
-The manual tests were divided into three main sections, each corresponding to a flow of activities that the user can perform.
+The manual tests were divided into six main sections, each corresponding to a flow of activities that the user can perform.
 
 <table>
     <thead>
