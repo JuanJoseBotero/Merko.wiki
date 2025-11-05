@@ -66,5 +66,7 @@ Once the product is selected, the system automatically displays a dashboard with
 * The user can log out from the top right corner of the interface.
 * The saved dashboards will remain associated with their account for future access.
 
-# 4. Despliegue de la Aplicación
+# 4. App deployment
+The application was deployed on GCP and can be accessed via this URL: http://34.31.138.222:5173/
+<img width="1913" height="964" alt="image" src="https://github.com/user-attachments/assets/6f68ad55-b273-40bf-8898-4e4e23732e7e" />
 
