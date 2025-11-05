@@ -68,5 +68,4 @@ Once the product is selected, the system automatically displays a dashboard with
 
 # 4. App deployment
 The application was deployed on GCP and can be accessed via this URL: http://34.31.138.222:5173/
-<img width="1308" height="679" alt="image" src="https://github.com/user-attachments/assets/fa2b8bc3-b923-4552-afae-f89a79c8aab5" />
 
