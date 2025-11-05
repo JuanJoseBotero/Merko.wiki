@@ -44,8 +44,6 @@ Yes, the main risks that could affect the implementation or success of the proje
   Some services and API costs are denominated in U.S. dollars.  
   **Contingency:** Keep a reserve in foreign currency and periodically adjust pricing to match exchange rate variations.
 
----
-
 ## 1.2 Conclusion and Viability
 
 The financial, technical, and operational analysis demonstrates that the **Merko** project is viable in all key aspects.
