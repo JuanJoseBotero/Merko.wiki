@@ -1,4 +1,4 @@
-# Manual tests
+# 1. Manual tests
 The manual tests were divided into six main sections, each corresponding to a flow of activities that the user can perform.
 
 <table>
@@ -63,3 +63,102 @@ The manual tests were divided into six main sections, each corresponding to a fl
         </tr>
     </tbody>
 </table>
+
+# 2. 
+
+# 3. Usability test results
+
+## 1. General Information
+
+| Field | Description |
+| :--- | :--- |
+| **Test Date** | 03/11/25 |
+| **Moderator** | Samuel Villa |
+| **Total Users** | 4 |
+| **Test Type** | Mixed (Virtual and In-person) |
+| **Average SUS Score** | 86.6 / 100 |
+| **Average Confidence** | 4.5 / 5 |
+
+---
+
+## 2. Hypotheses Summary
+
+| Hypothesis | Findings | Key Notes |
+| :--- | :--- | :--- |
+| **#1 — Navigation** | All users found it intuitive (average rating 5). | Some located "Demand Analysis" through the navigation bar, others via "Learn More". |
+| **#2 — Dashboard Creation** | The process was smooth; minor limitation with 5 prompts. | Suggested adding an API loading animation. |
+| **#3 — Dashboard Understanding** | Data visualization was clear and easy to interpret. | Some users had trouble locating dashboards inside the profile. |
+| **#4 — Registration** | Simple and fast; average 55s. | Missing validation feedback when entering incorrect credentials. |
+
+---
+
+## 3. Quantitative Metrics
+
+| Metric | Definition | U1 | U2 | U3 | U4 | Average |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Task 1 Time (s)** | Navigation efficiency | 25 | 28 | 22 | 26 | **25** |
+| **Task 1 Errors** | Misclicks/confusion | 0 | 0 | 0 | 0 | **0** |
+| **Task 2 Time (s)** | Dashboard creation | 320 | 270 | 310 | 290 | **298** |
+| **Task 2 Errors** | Incorrect steps | 0 | 1 | 1 | 0 | **0.5** |
+| **Task 3 Time (s)** | Interpretation speed | 120 | 130 | 140 | 125 | **129** |
+| **Task 4 Time (s)** | Registration speed | 50 | 60 | 55 | 52 | **54** |
+| **Average Confidence (1–5)** | User trust/satisfaction | 5 | 4 | 4 | 5 | **4.5** |
+
+---
+
+## 4. Task Completion Summary
+
+| # | Task Description | Avg. Time (s) | Errors | Completed | Help Needed | Observations |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| **1** | Find "Demand Analysis" | 25 | 0 | ✅ | ❌ | Quick and intuitive; all <30s. |
+| **2** | Create dashboard (5 prompts) | 301 | 0.4 | ✅ | ❌ | Smooth; some explored options longer. |
+| **3** | Interpret dashboard data | 125 | 0.4 | ✅ | ❌ | Clear graphs; minor confusion locating the section. |
+| **4** | Register and log in | 55 | 0.4 | ✅ | ❌ | Issue only with validation feedback. |
+
+---
+
+## 5. System Usability Scale (SUS)
+
+| # | Statement | U1 | U2 | U3 | U4 | Average |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| 1 | I would like to use this application frequently | 5 | 4 | 5 | 4 | **4.5** |
+| 2 | The application was unnecessarily complex (R) | 1 | 1 | 2 | 1 | **1.25** |
+| 3 | The application was easy to use | 5 | 4 | 4 | 5 | **4.5** |
+| 4 | I needed help to use it (R) | 1 | 1 | 2 | 1 | **1.25** |
+| 5 | Features were well integrated | 5 | 5 | 4 | 5 | **4.75** |
+| 6 | The application was inconsistent (R) | 1 | 1 | 2 | 1 | **1.25** |
+| 7 | I learned to use it quickly | 5 | 5 | 4 | 4 | **4.5** |
+| 8 | It was cumbersome (R) | 1 | 1 | 2 | 1 | **1.25** |
+| 9 | I felt confident using it | 5 | 4 | 4 | 5 | **4.5** |
+| 10 | I needed to learn many new things (R) | 1 | 2 | 2 | 1 | **1.5** |
+| **SUS (0–100)** |  | **90** | **86** | **80** | **92** | **87.0** |
+
+---
+
+## 6. General Observations
+
+| Category | Notes |
+| :--- | :--- |
+| **Strengths** | Clear interface, intuitive navigation, visually appealing dashboard, high confidence. |
+| **Issues Detected** | Difficulty locating the dashboard in the profile, weak validation feedback during login, 5-prompt limit. |
+| **Suggestions** | Add API data loading animation, allow more than 5 prompts, improve error/validation feedback. |
+
+---
+
+## 7. Overall Summary
+
+| Criteria | Success Threshold | Result | Met? |
+| :--- | :--- | :--- | :---: |
+| **Task 1: Navigation** | Completed by ≥2/3 users | 5/5 completed, avg. 25s | Yes |
+| **Task 2: Dashboard Creation** | Dashboard created correctly | 5/5 completed, avg. 298s | Yes |
+| **Task 3: Dashboard Interpretation** | < 2 minutes | Avg. 129s | Yes |
+| **Task 4: Registration** | < 1 minute, confidence ≥4 | Avg. 54s, 4.5 | Yes |
+| **SUS Score** | ≥ 68 | 87 | Yes |
+
+
+# 4. App deployment
+The application was deployed on GCP and can be accessed via this URL: http://34.31.138.222:5173/
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/c3529a52-e892-428c-9114-d32b6695902d" />
+
+# 5. Presentation
+See the presentation [here](https://www.canva.com/design/DAG3YMzwBbk/_xEXaxdGaHQvGynCdxgkEg/edit)
