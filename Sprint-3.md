@@ -350,3 +350,5 @@ Once the product is selected, the system automatically displays a dashboard with
 The application was deployed on GCP and can be accessed via this URL: http://34.31.138.222:5173/
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/c3529a52-e892-428c-9114-d32b6695902d" />
 
+# 5. Presentation
+See the presentation [here](https://www.canva.com/design/DAG3YMzwBbk/_xEXaxdGaHQvGynCdxgkEg/edit)
