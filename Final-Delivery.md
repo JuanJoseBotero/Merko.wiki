@@ -64,7 +64,30 @@ The manual tests were divided into six main sections, each corresponding to a fl
     </tbody>
 </table>
 
-# 2. 
+# 2. Automated Software Testing
+## 1. Test Automation Strategy
+During the development of Merko, an automated testing strategy based on pytest was implemented. The goal was to ensure the stability of the backend (Django REST Framework) and the correct integration with external services (APIs).
+
+The strategy was complemented by continuous manual testing on the frontend (React) to validate the dynamic data visualization in the dashboards.
+
+### Classification of Automated Tests
+The automated tests were classified according to their purpose:
+* **Unit Tests:** To validate specific functions.
+* **Integration Tests:** To ensure communication between components (API ↔ Backend ↔ Frontend).
+* **Functional Tests:** To simulate real-world scenarios on the main endpoints.
+
+## 2. Results Achieved
+* All tests were executed successfully.
+* Only one bug was detected during test execution.
+* Multiple complete user flows were validated, from registration/login to dashboard generation.
+* Errors in external APIs were simulated to ensure a controlled response.
+* Complementary manual tests were performed to evaluate visualization in React and real-time data handling.
+
+## 3. Conclusions
+* Automation with pytest allowed for the execution of complete flows and validation of the behavior of the system's multiple integrations (OpenAI, UN Comtrade, and The World Bank). Integration with Google Trends was also evaluated during testing; however, its use was discarded due to the limitations of pytrends, which did not support the volume of requests required by the project.
+* Manual tests on the frontend were essential for validating the user's visual experience and the consistency of the rendered data.
+* Together, this strategy provided a solid, reproducible, and scalable foundation for the project's continuous evolution.
+
 
 # 3. Usability test results
 
