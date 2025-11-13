@@ -75,6 +75,21 @@ The automated tests were classified according to their purpose:
 * **Unit Tests:** To validate specific functions.
 * **Integration Tests:** To ensure communication between components (API ↔ Backend ↔ Frontend).
 * **Functional Tests:** To simulate real-world scenarios on the main endpoints.
+* **Scenario Tests:** Evaluate complete user flows that combine multiple functionalities, validating that the system behaves correctly under real conditions.
+
+### Test Case Summary
+
+| **Test Case** | **User Story** | **Test Type** |
+|---------------------|--------------------------|--------------------|
+| Basic Navigation | US01: Prompts Catalog | Functional |
+| Selection and Editing of a Prompt | US02: Message Parameterization | Functional |
+| Successful Request to OpenAI API | US03: Analysis with AI | Integration |
+| API Error Handling | US03: Analysis with AI | Integration |
+| User Registration | US13: Login | Scenario |
+| User Login | US13: Login | Integración |
+| Integration with Google Trends | US04: Web Scraping | Unit |
+| Validation of AI Output Format for Nivo Charts | US05: Visual Dashboard | Unit |
+
 
 ## 2. Results Achieved
 * All tests were executed successfully.
